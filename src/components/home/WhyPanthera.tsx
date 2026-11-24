@@ -36,16 +36,16 @@ const PILLARS = [
 export function WhyPanthera() {
   const [active, setActive] = useState(0);
   return (
-    <section className="relative bg-ivory py-28 text-ink md:py-40" aria-label="Why Panthera Properties">
+    <section className="relative bg-ivory py-10 text-ink md:py-16" aria-label="Why Panthera Properties">
       <div className="container-x">
-        <FadeUp className="mb-8 flex items-center gap-4">
+        <FadeUp className="mb-4 flex items-center gap-4">
           <span className="eyebrow text-gold">05</span>
           <span className="h-px w-16 bg-ink/15" />
           <span className="eyebrow text-ink/60">Why Panthera</span>
         </FadeUp>
         <RevealLines text={"A quieter,\nmore considered\nway to move"} className="display max-w-5xl text-[clamp(2.4rem,6vw,6rem)]" />
 
-        <div className="mt-20 grid gap-16 lg:mt-28 lg:grid-cols-12">
+        <div className="mt-8 grid gap-8 lg:mt-10 lg:grid-cols-12">
           <div className="hidden lg:col-span-5 lg:block">
             <div className="sticky top-28 aspect-[4/5] overflow-hidden bg-ink">
               <AnimatePresence initial={false}>
@@ -66,7 +66,7 @@ export function WhyPanthera() {
           </div>
           <ol className="lg:col-span-6 lg:col-start-7">
             {PILLARS.map((p, i) => (
-              <Pillar key={p.title} index={i} {...p} onActive={() => setActive(i)} active={active === i} />
+              <Pillar key={p.title} index={i} {...p} onActive={setActive} active={active === i} />
             ))}
           </ol>
         </div>
@@ -88,23 +88,23 @@ function Pillar({
   body: string;
   image: string;
   active: boolean;
-  onActive: () => void;
+  onActive: (index: number) => void;
 }) {
   const ref = useRef<HTMLLIElement>(null);
   const inView = useInView(ref, { margin: "-45% 0px -45% 0px" });
   useEffect(() => {
-    if (inView) onActive();
-  }, [inView, onActive]);
+    if (inView) onActive(index);
+  }, [inView, index, onActive]);
   return (
-    <li ref={ref} className="border-t border-ink/15 py-12 lg:min-h-[52vh] lg:py-16">
-      <div className="relative mb-8 aspect-[16/10] overflow-hidden lg:hidden">
+    <li ref={ref} className="border-t border-ink/15 py-6 lg:py-8">
+      <div className="relative mb-4 aspect-[16/10] overflow-hidden lg:hidden">
         <Image src={image} alt="" fill sizes="100vw" className="object-cover" />
       </div>
-      <p className={`eyebrow mb-6 transition-colors duration-500 ${active ? "text-gold" : "text-ink/40"}`}>0{index + 1}</p>
+      <p className={`eyebrow mb-3 transition-colors duration-500 ${active ? "text-gold" : "text-ink/40"}`}>0{index + 1}</p>
       <h3 className={`display text-[clamp(2rem,3.6vw,3.6rem)] transition-opacity duration-700 ${active ? "opacity-100" : "lg:opacity-35"}`}>
         {title}
       </h3>
-      <p className={`mt-6 max-w-lg text-base leading-relaxed text-ink/70 transition-opacity duration-700 ${active ? "opacity-100" : "lg:opacity-50"}`}>
+      <p className={`mt-3 max-w-lg text-base leading-relaxed text-ink/70 transition-opacity duration-700 ${active ? "opacity-100" : "lg:opacity-50"}`}>
         {body}
       </p>
     </li>
