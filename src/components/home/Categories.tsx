@@ -17,10 +17,11 @@ export function Categories({ counts }: { counts: Record<string, number> }) {
             <span className="h-px w-16 bg-line" />
             <span className="eyebrow">Collections</span>
           </FadeUp>
-          <RevealLines text={"Four ways\nto find your place"} className="display text-[clamp(2.4rem,6vw,6rem)]" />
+          <RevealLines text={"Property for sale\nin Colombo"} className="display text-[clamp(2.4rem,6vw,6rem)]" />
         </div>
         <FadeUp className="max-w-sm text-sm leading-relaxed text-mist">
-          From sky-high residences to quiet garden plots — each collection opens a curated, filtered view of our listings.
+          Explore apartments, houses and villas, land and commercial property across Colombo 1–15 and the suburbs.{" "}
+          <Link href="/properties" className="link-underline">Search properties by neighbourhood</Link>.
         </FadeUp>
       </div>
 

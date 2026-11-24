@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import type { Neighborhood, Property, PropertyImage } from "@prisma/client";
 import { BRAND, PROPERTY_TYPE_LABEL, SITE_URL } from "./constants";
 
@@ -12,6 +13,17 @@ export function JsonLd({ data }: { data: object }) {
 }
 
 export const absoluteUrl = (u: string) => (u.startsWith("http") ? u : `${SITE_URL}${u.startsWith("/") ? "" : "/"}${u}`);
+
+export function pageMetadata(title: string, description: string, path: string): Metadata {
+  const socialTitle = `${title} — ${BRAND.name}`;
+  return {
+    title,
+    description,
+    alternates: { canonical: path },
+    openGraph: { type: "website", locale: "en_LK", siteName: BRAND.name, title: socialTitle, description, url: absoluteUrl(path) },
+    twitter: { card: "summary_large_image", title: socialTitle, description },
+  };
+}
 
 export function organizationJsonLd(c: { logoUrl?: string; email?: string; address?: string }) {
   return {

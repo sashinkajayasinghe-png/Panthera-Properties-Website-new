@@ -1,4 +1,5 @@
-import type { Metadata } from "next";
+import Link from "next/link";
+import { absoluteUrl, JsonLd, pageMetadata } from "@/lib/seo";
 import { BRAND } from "@/lib/constants";
 import { getHomepageContent } from "@/lib/content";
 import { getNeighborhoods } from "@/lib/queries";
@@ -6,11 +7,11 @@ import { whatsappLink } from "@/lib/whatsapp";
 import { PageHero } from "@/components/layout/PageHero";
 import { LeadForm } from "@/components/forms/LeadForm";
 
-export const metadata: Metadata = {
-  title: "Private Consultation & Viewings",
-  description: "Request a private consultation, schedule a viewing or speak with Panthera Properties in Colombo by phone or WhatsApp.",
-  alternates: { canonical: "/contact" },
-};
+export const metadata = pageMetadata(
+  "Contact Our Colombo Real Estate Agents",
+  "Call or WhatsApp Panthera Properties to arrange a viewing, discuss buying a property or list a home, plot of land or commercial space in Colombo and its suburbs.",
+  "/contact",
+);
 
 type Props = { searchParams: Promise<{ type?: string }> };
 
@@ -20,7 +21,12 @@ export default async function ContactPage({ searchParams }: Props) {
   const initial = type === "viewing" ? "VIEWING_REQUEST" : type === "sell" ? "SELL_PROPERTY" : "CONSULTATION";
   return (
     <>
-      <PageHero eyebrow="Private consultation" title={content.consultationHeadline} intro={content.consultationBody} image={content.consultationImage} compact />
+      <JsonLd data={{
+        "@context": "https://schema.org", "@type": "ContactPage",
+        "@id": absoluteUrl("/contact#page"), url: absoluteUrl("/contact"), name: "Contact Panthera Properties",
+        mainEntity: { "@id": absoluteUrl("/#organization") },
+      }} />
+      <PageHero eyebrow="Contact Panthera Properties · Colombo" title={content.consultationHeadline} intro={content.consultationBody} image={content.consultationImage} compact />
       <section className="container-x grid gap-16 py-20 pb-32 lg:grid-cols-12 md:py-28">
         <div className="lg:col-span-4">
           <p className="eyebrow mb-6 text-gold">Speak with us</p>
@@ -43,7 +49,8 @@ export default async function ContactPage({ searchParams }: Props) {
         <div className="lg:col-span-7 lg:col-start-6">
           <p className="eyebrow mb-3 text-gold">Request a consultation</p>
           <p className="mb-8 text-sm leading-relaxed text-mist">
-            Choose how we can help — a private consultation, a viewing, or selling your property — and we will respond personally.
+            For a viewing, share the listing that interests you. If you’re buying or selling in Colombo 1–15 or the suburbs, tell us the property type, neighbourhood and budget or asking price.{" "}
+            <Link href="/properties" className="link-underline">Browse Colombo property listings</Link>.
           </p>
           <LeadForm type={initial} allowTypeChoice source="contact-page" hoods={hoods.map((h) => ({ slug: h.slug, name: h.name }))} />
         </div>

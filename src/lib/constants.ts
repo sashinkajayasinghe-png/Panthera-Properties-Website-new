@@ -11,7 +11,7 @@ export const BRAND = {
   whatsapp: "94778879643",
 } as const;
 
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").replace(/\/$/, "");
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || (process.env.NODE_ENV === "production" ? "https://www.pantheraproperties.vip" : "http://localhost:3000")).replace(/\/$/, "");
 
 export const PROPERTY_TYPE_LABEL: Record<PropertyType, string> = {
   APARTMENT: "Apartment",

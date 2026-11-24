@@ -1,5 +1,6 @@
 import { prisma } from "@/lib/prisma";
-import { CATEGORIES } from "@/lib/constants";
+import { JsonLd, absoluteUrl, pageMetadata } from "@/lib/seo";
+import { BRAND, CATEGORIES } from "@/lib/constants";
 import { buildWhere, parseFilters } from "@/lib/search";
 import { getFeatured, getNeighborhoods } from "@/lib/queries";
 import { getHomepageContent } from "@/lib/content";
@@ -10,6 +11,12 @@ import { Featured } from "@/components/home/Featured";
 import { NeighborhoodShowcase } from "@/components/home/Neighborhoods";
 import { WhyPanthera } from "@/components/home/WhyPanthera";
 import { Consultation } from "@/components/home/Consultation";
+
+export const metadata = pageMetadata(
+  "Colombo Real Estate Agents",
+  "Explore houses, villas, apartments, land and commercial property across Colombo 1–15 and the suburbs. Browse neighbourhood guides or arrange a private viewing.",
+  "/",
+);
 
 export default async function HomePage() {
   const [content, featured, hoods, hoodCounts, categoryCounts] = await Promise.all([
@@ -26,6 +33,11 @@ export default async function HomePage() {
 
   return (
     <>
+      <JsonLd data={{
+        "@context": "https://schema.org", "@type": "WebSite",
+        "@id": absoluteUrl("/#website"), url: absoluteUrl("/"), name: BRAND.name,
+        publisher: { "@id": absoluteUrl("/#organization") },
+      }} />
       <Hero headline={content.heroHeadline} subtext={content.heroSubtext} image={content.heroImage} video={content.heroVideo || undefined} />
       <Intro headline={content.introHeadline} body={content.introBody} image={content.introImage} />
       <Categories counts={counts} />
