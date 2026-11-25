@@ -59,6 +59,7 @@ export function Cursor() {
 export function IntroLoader() {
   const [show, setShow] = useState(false);
   useEffect(() => {
+    if (window.matchMedia("(max-width: 767px), (pointer: coarse)").matches) return;
     try {
       if (sessionStorage.getItem("pp:intro") || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
       sessionStorage.setItem("pp:intro", "1");
