@@ -270,4 +270,8 @@ html.lenis body {
     scroll-behavior: auto !important;
   }
 }
-
+@media (max-width: 767px), (pointer: coarse) {
+  section[aria-label="Introduction"] .animate-kenburns {
+    animation: none;
+  }
+}
