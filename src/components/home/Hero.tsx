@@ -68,7 +68,7 @@ export function Hero({ headline, subtext, image, video }: { headline: string; su
             {subtext}
           </motion.p>
           <motion.div
-            className="flex flex-wrap gap-3"
+            className="hero-actions flex flex-wrap gap-3"
             initial={reduce ? false : { opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1.1, delay: 1.3 }}
