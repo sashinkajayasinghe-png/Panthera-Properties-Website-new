@@ -274,10 +274,6 @@ html.lenis body {
   section[aria-label="Introduction"] .animate-kenburns {
     animation: none;
   }
- @media (max-width: 767px), (pointer: coarse) {
-  section[aria-label="Introduction"] .animate-kenburns {
-    animation: none;
-  }
 
   section[aria-label="Introduction"] h1 span,
   section[aria-label="Introduction"] p,
@@ -285,5 +281,4 @@ html.lenis body {
     opacity: 1 !important;
     transform: none !important;
   }
-} 
 }
