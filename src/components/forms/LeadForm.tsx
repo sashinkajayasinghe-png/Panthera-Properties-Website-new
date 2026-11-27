@@ -94,8 +94,22 @@ export function LeadForm(props: Props) {
         setStatus({ kind: "error", message: json.error ?? "We could not submit your request. Please try again." });
         return;
       }
-      setStatus({ kind: "ok" });
-      props.onSuccess?.();
+setStatus({ kind: "ok" });
+
+const eventName =
+  type === "VIEWING_REQUEST"
+    ? "schedule_viewing"
+    : type === "SELL_PROPERTY"
+    ? "sell_property"
+    : type === "CONSULTATION"
+    ? "request_consultation"
+    : "generate_lead";
+
+(window as Window & {
+  gtag?: (...args: unknown[]) => void;
+}).gtag?.("event", eventName);
+
+props.onSuccess?.();
     } catch {
       setStatus({ kind: "error", message: "Network error — your request was not submitted. Please try again or contact us on WhatsApp." });
     }
