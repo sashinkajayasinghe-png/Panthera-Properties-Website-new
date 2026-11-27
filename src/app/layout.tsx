@@ -55,16 +55,23 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
             gtag('config', 'G-4QP6J798E8');
-          
+
 document.addEventListener('click', function(e) {
   if (window.location.pathname.startsWith('/admin')) return;
 
-  var link = e.target.closest?.('a[href]');
+  var link = e.target instanceof Element
+    ? e.target.closest('a[href]')
+    : null;
+
   if (!link) return;
 
-  var href = link.getAttribute('href') || '';
+  var href = (link.getAttribute('href') || '').toLowerCase();
 
-  if (/^https?:\/\/(wa\.me|api\.whatsapp\.com|web\.whatsapp\.com)(\/|$)/i.test(href)) {
+  if (
+    href.startsWith('https://wa.me/') ||
+    href.startsWith('https://api.whatsapp.com/') ||
+    href.startsWith('https://web.whatsapp.com/')
+  ) {
     gtag('event', 'whatsapp_click');
   } else if (href.startsWith('tel:')) {
     gtag('event', 'phone_click');
@@ -72,6 +79,7 @@ document.addEventListener('click', function(e) {
     gtag('event', 'email_click');
   }
 });
+
           `}
         </Script>
 
