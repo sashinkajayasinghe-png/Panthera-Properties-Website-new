@@ -55,6 +55,23 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
             gtag('config', 'G-4QP6J798E8');
+          
+document.addEventListener('click', function(e) {
+  if (window.location.pathname.startsWith('/admin')) return;
+
+  var link = e.target.closest?.('a[href]');
+  if (!link) return;
+
+  var href = link.getAttribute('href') || '';
+
+  if (/^https?:\/\/(wa\.me|api\.whatsapp\.com|web\.whatsapp\.com)(\/|$)/i.test(href)) {
+    gtag('event', 'whatsapp_click');
+  } else if (href.startsWith('tel:')) {
+    gtag('event', 'phone_click');
+  } else if (href.startsWith('mailto:')) {
+    gtag('event', 'email_click');
+  }
+});
           `}
         </Script>
 
