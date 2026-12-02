@@ -48,7 +48,8 @@ export function Footer({ email, address }: { email?: string; address?: string })
         <div className="mt-24 flex flex-col gap-4 border-t border-line py-8 text-xs text-mist md:flex-row md:items-center md:justify-between">
           <p>© {new Date().getFullYear()} {BRAND.name}. Colombo, Sri Lanka.</p>
           <div className="flex gap-6">
-            <Link href="/privacy" className="link-underline hover:text-ivory">Privacy</Link>
+           <Link href="/blog" className="link-underline hover:text-ivory">Blog</Link>
+ <Link href="/privacy" className="link-underline hover:text-ivory">Privacy</Link>
             <Link href="/privacy#cookies" className="link-underline hover:text-ivory">Cookies</Link>
           </div>
         </div>

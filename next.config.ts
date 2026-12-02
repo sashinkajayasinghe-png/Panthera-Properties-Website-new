@@ -9,6 +9,12 @@ const securityHeaders = [
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+outputFileTracingIncludes: {
+  "/blog": ["./content/blog/**/*"],
+  "/blog/*": ["./content/blog/**/*"],
+  "/sitemap.xml": ["./content/blog/**/*"],
+},
+
   images: {
     formats: ["image/avif", "image/webp"],
     remotePatterns: [

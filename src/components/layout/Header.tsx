@@ -6,12 +6,15 @@ import { useEffect, useRef, useState } from "react";
 import { BRAND } from "@/lib/constants";
 import { Wordmark } from "./Wordmark";
 
+
 const LINKS = [
   { href: "/properties", label: "Properties", className: "" },
   { href: "/neighborhoods", label: "Neighbourhoods", className: "hidden md:inline" },
   { href: "/about", label: "About", className: "hidden lg:inline" },
+  { href: "/blog", label: "Blog", className: "" },
   { href: "/contact", label: "Consultation", className: "" },
 ];
+
 
 export function Header({ logoUrl }: { logoUrl?: string }) {
   const pathname = usePathname();
@@ -49,7 +52,7 @@ export function Header({ logoUrl }: { logoUrl?: string }) {
           <Link href="/" className="relative z-10 shrink-0" aria-label={`${BRAND.name} — home`}>
             <Wordmark logoUrl={logoUrl} />
           </Link>
-          <nav aria-label="Primary" className="flex items-center gap-5 md:gap-10">
+          <nav aria-label="Primary" className="flex items-center gap-3 sm:gap-5 md:gap-6 lg:gap-8">
             {LINKS.map((l) => {
               const active = pathname === l.href || pathname.startsWith(`${l.href}/`);
               return (
