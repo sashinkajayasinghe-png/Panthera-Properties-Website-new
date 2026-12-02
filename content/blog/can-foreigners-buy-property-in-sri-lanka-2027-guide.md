@@ -11,7 +11,8 @@ secondaryKeywords:
   - "Sri Lanka dual citizen buy land"
   - "Colombo real estate investment 2027"
 author: "Panthera Properties"
-publishedAt: "2027-01-05"
+publishedAt: "2026-12-02"
+draft: false
 category: "Legal & Tax"
 tags:
   - "Sri Lanka Real Estate"
@@ -23,7 +24,6 @@ tags:
   - "Colombo Suburbs"
 featuredImage: "can-foreigners-buy-property-in-sri-lanka-2027-guide.jpg"
 featuredImageAlt: "Twilight view of Colombo's waterfront skyline and luxury residential towers overlooking the Indian Ocean"
-canonicalUrl: "https://www.google.com/search?q=https://www.pantheraproperties.vip/journal/can-foreigners-buy-property-in-sri-lanka-2027-guide"
 openGraph:
   title: "Can Foreigners Buy Property in Sri Lanka? The Complete 2027 Guide"
   description: "Freehold condominium rights, 99-year land leases, dual-citizen exemptions, IIA repatriation, and 2027 Colombo property taxes explained for overseas buyers."
