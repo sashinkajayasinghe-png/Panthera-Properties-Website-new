@@ -2,8 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useCallback, useEffect, useRef, useState } from "react";
-import { gsap } from "gsap";
+import { useEffect, useRef, useState } from "react";
 import type { PropertyCardData } from "@/lib/queries";
 import { PROPERTY_TYPE_LABEL } from "@/lib/constants";
 import { formatArea, formatLand, formatLKR } from "@/lib/format";
@@ -14,16 +13,7 @@ import { QuickFinder } from "@/components/search/QuickFinder";
 export function Featured({ properties }: { properties: PropertyCardData[] }) {
   const track = useRef<HTMLDivElement>(null);
   const progress = useRef<HTMLSpanElement>(null);
-  const targetX = useRef(0);
   const [edge, setEdge] = useState({ start: true, end: false });
-
-  const moveTo = useCallback((x: number) => {
-    const el = track.current;
-    if (!el) return;
-    targetX.current = Math.max(0, Math.min(x, el.scrollWidth - el.clientWidth));
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) el.scrollLeft = targetX.current;
-    else gsap.to(el, { scrollLeft: targetX.current, duration: 0.7, ease: "power3.out", overwrite: true });
-  }, []);
 
   useEffect(() => {
     const el = track.current;
@@ -37,12 +27,12 @@ export function Featured({ properties }: { properties: PropertyCardData[] }) {
       if ((e.target as HTMLElement).closest("[data-gallery-intro]")) return;
       const rect = el.getBoundingClientRect();
       if (rect.top < -8 || rect.bottom > window.innerHeight + 8) return;
-      if (!gsap.isTweening(el)) targetX.current = el.scrollLeft;
       const max = el.scrollWidth - el.clientWidth;
-      if ((e.deltaY < 0 && targetX.current <= 1) || (e.deltaY > 0 && targetX.current >= max - 1)) return;
+      if ((e.deltaY < 0 && el.scrollLeft <= 1) || (e.deltaY > 0 && el.scrollLeft >= max - 1)) return;
       e.preventDefault();
       e.stopPropagation();
-      moveTo(targetX.current + (e.deltaMode === 1 ? e.deltaY * 40 : e.deltaY) * 1.4);
+      const unit = e.deltaMode === WheelEvent.DOM_DELTA_LINE ? 40 : e.deltaMode === WheelEvent.DOM_DELTA_PAGE ? el.clientWidth : 1;
+      el.scrollLeft += e.deltaY * unit * 1.4;
     };
 
     const onScroll = () => {
@@ -57,18 +47,21 @@ export function Featured({ properties }: { properties: PropertyCardData[] }) {
     el.addEventListener("scroll", onScroll, { passive: true });
     window.addEventListener("resize", onScroll);
     return () => {
-      gsap.killTweensOf(el);
       el.removeEventListener("wheel", onWheel);
       el.removeEventListener("scroll", onScroll);
       window.removeEventListener("resize", onScroll);
     };
-  }, [moveTo, properties.length]);
+  }, [properties.length]);
 
   if (!properties.length) return null;
 
   const page = (dir: 1 | -1) => {
     const el = track.current;
-    if (el) moveTo(el.scrollLeft + dir * el.clientWidth * 0.6);
+    if (!el) return;
+    el.scrollBy({
+      left: dir * el.clientWidth * 0.6,
+      behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth",
+    });
   };
 
   return (
