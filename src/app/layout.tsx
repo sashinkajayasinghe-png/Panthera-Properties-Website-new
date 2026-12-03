@@ -46,7 +46,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-4QP6J798E8"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
         />
 
         <Script id="google-analytics" strategy="afterInteractive">

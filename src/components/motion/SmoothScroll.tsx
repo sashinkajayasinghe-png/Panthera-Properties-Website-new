@@ -3,10 +3,6 @@
 import { useEffect } from "react";
 import { usePathname } from "next/navigation";
 import Lenis from "lenis";
-import { gsap } from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
-
-gsap.registerPlugin(ScrollTrigger);
 
 declare global {
   interface Window {
@@ -27,14 +23,9 @@ export function SmoothScroll() {
     const coarse = window.matchMedia("(pointer: coarse)").matches;
     if (reduce || coarse) return;
 
-    const lenis = new Lenis({ duration: 1.15, easing: (t) => 1 - Math.pow(1 - t, 4), anchors: true });
+    const lenis = new Lenis({ autoRaf: true, duration: 1.15, easing: (t) => 1 - Math.pow(1 - t, 4), anchors: true });
     window.__lenis = lenis;
-    lenis.on("scroll", ScrollTrigger.update);
-    const tick = (time: number) => lenis.raf(time * 1000);
-    gsap.ticker.add(tick);
-    gsap.ticker.lagSmoothing(0);
     return () => {
-      gsap.ticker.remove(tick);
       lenis.destroy();
       window.__lenis = undefined;
     };
@@ -44,8 +35,6 @@ export function SmoothScroll() {
     if (window.location.hash) return;
     window.__lenis?.scrollTo(0, { immediate: true });
     window.scrollTo(0, 0);
-    const id = window.setTimeout(() => ScrollTrigger.refresh(), 400);
-    return () => window.clearTimeout(id);
   }, [pathname]);
 
   return null;

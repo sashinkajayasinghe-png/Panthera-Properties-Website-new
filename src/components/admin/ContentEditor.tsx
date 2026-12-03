@@ -63,7 +63,7 @@ export function ContentEditor({ initial }: { initial: HomepageContent }) {
         {Text({ k: "heroHeadline", label: "Headline", area: true, hint: "Use a line break to split lines." })}
         {Text({ k: "heroSubtext", label: "Supporting text" })}
         <ImageField label="Hero image (also used as the mobile and reduced-motion fallback)" value={v.heroImage} onChange={(url) => set("heroImage", url)} error={errors.heroImage} />
-        {Text({ k: "heroVideo", label: "Hero video URL (optional, https .mp4/.webm)", hint: "Plays muted on desktop only. Leave empty to use the image." })}
+        {Text({ k: "heroVideo", label: "Hero video URL (optional, https .mp4/.webm)", hint: "Visitors can choose to play it muted. Leave empty to use the image only." })}
       </section>
 
       <section className="space-y-6">

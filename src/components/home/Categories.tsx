@@ -44,7 +44,8 @@ export function Categories({ counts }: { counts: Record<string, number> }) {
                 src={c.image}
                 alt=""
                 fill
-                sizes="(min-width: 1024px) 60vw, 100vw"
+                quality={65}
+                sizes={on ? "(min-width: 1680px) 900px, 54vw" : "(min-width: 1680px) 216px, 13vw"}
                 className={`object-cover transition-[transform,filter] duration-[1400ms] ease-[var(--ease-out-soft)] ${
                   on ? "scale-100 grayscale-0" : "scale-110 grayscale-[60%]"
                 }`}

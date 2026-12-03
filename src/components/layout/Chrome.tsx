@@ -1,11 +1,8 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import { AnimatePresence, motion } from "motion/react";
 import { whatsappLink } from "@/lib/whatsapp";
-import { LOGO_FULL } from "./Wordmark";
 
 /** Cursor follower with contextual labels (elements with data-cursor="View"). Pointer devices only. */
 export function Cursor() {
@@ -55,45 +52,6 @@ export function Cursor() {
   );
 }
 
-/** Brief branded intro on the first visit of a session. Never blocks interaction. */
-export function IntroLoader() {
-  const [show, setShow] = useState(false);
-  useEffect(() => {
-    if (window.matchMedia("(max-width: 767px), (pointer: coarse)").matches) return;
-    try {
-      if (sessionStorage.getItem("pp:intro") || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-      sessionStorage.setItem("pp:intro", "1");
-    } catch {
-      return;
-    }
-    setShow(true);
-    const t = window.setTimeout(() => setShow(false), 1700);
-    return () => window.clearTimeout(t);
-  }, []);
-  return (
-    <AnimatePresence>
-      {show && (
-        <motion.div
-          className="pointer-events-none fixed inset-0 z-[100] flex items-center justify-center bg-ink"
-          initial={{ clipPath: "inset(0 0 0 0)" }}
-          exit={{ clipPath: "inset(0 0 100% 0)" }}
-          transition={{ duration: 1, ease: [0.76, 0, 0.24, 1] }}
-          aria-hidden
-        >
-          <motion.div
-            className="relative h-44 w-48 md:h-60 md:w-64"
-            initial={{ opacity: 0, scale: 0.94, filter: "blur(6px)" }}
-            animate={{ opacity: 1, scale: 1, filter: "blur(0px)" }}
-            transition={{ duration: 1.1, ease: [0.22, 1, 0.36, 1] }}
-          >
-            <Image src={LOGO_FULL} alt="" fill sizes="256px" priority className="object-contain" />
-          </motion.div>
-        </motion.div>
-      )}
-    </AnimatePresence>
-  );
-}
-
 /** Notice for essential-only storage. The site sets no analytics or advertising cookies. */
 export function CookieNotice() {
   const [show, setShow] = useState(false);
@@ -113,7 +71,7 @@ export function CookieNotice() {
     <div role="region" aria-label="Cookie notice" className="fixed inset-x-4 bottom-4 z-[70] max-w-md border border-line bg-charcoal/95 p-5 text-sm backdrop-blur md:left-6 md:right-auto">
       <p className="text-mist">
         We use only essential browser storage — to remember your preferences. No advertising or analytics cookies.{" "}
-        <Link href="/privacy#cookies" className="text-ivory underline underline-offset-4">Learn more</Link>
+        <Link href="/privacy#cookies" className="text-ivory underline underline-offset-4">Read our cookie policy</Link>
       </p>
       <button type="button" onClick={dismiss} className="btn mt-4 min-h-0 px-5 py-2.5">
         Understood

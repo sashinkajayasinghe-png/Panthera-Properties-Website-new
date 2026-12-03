@@ -1,6 +1,6 @@
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
-import { CookieNotice, Cursor, IntroLoader, WhatsAppFab } from "@/components/layout/Chrome";
+import { CookieNotice, Cursor, WhatsAppFab } from "@/components/layout/Chrome";
 import { SmoothScroll } from "@/components/motion/SmoothScroll";
 import { AssistantWidget } from "@/components/assistant/AssistantWidget";
 import { JsonLd, organizationJsonLd } from "@/lib/seo";
@@ -15,7 +15,6 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
     <>
       <JsonLd data={organizationJsonLd(content)} />
       <SmoothScroll />
-      <IntroLoader />
       <Header logoUrl={content.logoUrl || undefined} />
       <main id="main" tabIndex={-1} className="outline-none">
         {children}

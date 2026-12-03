@@ -229,20 +229,16 @@ html.lenis body {
 }
 @keyframes scrollcue {
   0% {
-    transform: scaleY(0);
-    transform-origin: top;
+    transform: translateY(-50%) scaleY(0);
   }
   45% {
     transform: scaleY(1);
-    transform-origin: top;
   }
   55% {
     transform: scaleY(1);
-    transform-origin: bottom;
   }
   100% {
-    transform: scaleY(0);
-    transform-origin: bottom;
+    transform: translateY(50%) scaleY(0);
   }
 }
 @keyframes marquee {
