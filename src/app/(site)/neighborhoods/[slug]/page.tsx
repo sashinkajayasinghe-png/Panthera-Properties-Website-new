@@ -6,6 +6,7 @@ import { parseFilters } from "@/lib/search";
 import { countSamples, getNeighborhoods, searchProperties } from "@/lib/queries";
 import { PageHero } from "@/components/layout/PageHero";
 import { EmptyResults, ListingGrid, Pagination, SampleNotice } from "@/components/search/Listings";
+import { buyerNotes } from "../../../../../lib/neighborhood-guides";
 
 type Props = { params: Promise<{ slug: string }>; searchParams: Promise<Record<string, string | string[] | undefined>> };
 
@@ -32,6 +33,14 @@ export default async function NeighborhoodPage({ params, searchParams }: Props) 
   return (
     <>
       <PageHero eyebrow={h.tagline ?? undefined} title={h.name} intro={h.description ?? undefined} image={h.imageUrl} imageNote="Illustrative imagery" compact />
+      {h.slug === "battaramulla" && (
+  <section className="container-x pt-12" aria-labelledby="battaramulla-guide">
+    <h2 id="battaramulla-guide" className="display text-3xl">
+      Buying a home in Battaramulla
+    </h2>
+    <p className="mt-4 max-w-2xl">{buyerNotes.battaramulla}</p>
+  </section>
+)}
       <section className="container-x py-16 pb-24">
         <div className="mb-10 flex flex-wrap items-center justify-between gap-4 border-b border-line pb-6">
           <p className="text-sm text-mist">{total} {total === 1 ? "property" : "properties"} in {h.name}</p>
