@@ -13,6 +13,8 @@ secondaryKeywords:
 author: "Panthera Properties"
 publishedAt: "2026-12-07"
 draft: false
+featuredImage: "what-lkr-100m-to-250m-buys-in-colombo-and-suburbs.jpg"
+featuredImageAlt: "A Colombo high-rise apartment and a suburban house with a private garden"
 category: "Yield & Math"
 tags:
   - "Budget Guide"
