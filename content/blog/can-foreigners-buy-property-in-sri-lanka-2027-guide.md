@@ -91,6 +91,8 @@ Colombo is a city of distinct micro-markets, and the right address depends on wh
 - **High-Demand Inner Suburbs (Rajagiriya & Nawala):** Just minutes from Colombo 07 and major commercial corridors, Rajagiriya and Nawala attract steady professional and executive tenant demand, balancing more accessible entry prices with indicative gross long-let yields around **5% to 6%** ([Home Lands Investor Map](https://homelandsmelbourne.com.au/locations-property/)). For dual citizens seeking private ground rather than a high-rise tower, quiet residential lanes in Nawala offer a rare mix of central access and architectural privacy.
 - **Established Family & Coastal Suburbs (Battaramulla, Nugegoda, Dehiwala & Mount Lavinia):** Battaramulla and Nugegoda benefit from strong administrative, school-catchment, and local end-user demand that supports resale liquidity ([73Avenue Realtors](https://73avenuerealtors.com/news/colombo-suburbs-transform-into-sri-lankas-prime-property-investment-destinations)), while Dehiwala and Mount Lavinia appeal to buyers looking for coastal views and expat rental appeal.
 
+To compare these areas at the same budget, see [what LKR 100 million to 250 million buys in Colombo and its suburbs](/blog/what-lkr-100m-to-250m-buys-in-colombo-and-suburbs).
+
 ## 6. Five Steps to Buying Safely From Abroad
 
 1. **Define your ownership route first:** Confirm whether you are purchasing as a foreign national (condominium or 99-year lease) or a dual citizen (condominium, villa, or land).
