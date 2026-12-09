@@ -36,6 +36,8 @@ For overseas investors and Sri Lankan diaspora families in the UK, Australia, Eu
 
 In 2027, absentee ownership in Colombo no longer requires relying on an informal favour from a relative or crossing your fingers with an unstamped template agreement. With disciplined **corporate-tenant vetting**, **notarially attested lease deeds**, and **structured inspection governance**, managing a Colombo rental remotely is straightforward and predictable. At [Panthera Properties](https://www.pantheraproperties.vip/), we help overseas buyers design their asset selection around low-friction management from day one.
 
+For further location context, explore Panthera’s neighbourhood pages for [Rajagiriya](/neighborhoods/rajagiriya) and [Nawala](/neighborhoods/nawala).
+
 ## 1. Choose the Right Legal Agreement: Why Notarised Leases Matter
 
 Never let a casual broker hand your tenant an informal, unstamped agreement downloaded from the internet. Sri Lanka's **[Recovery of Possession of Premises Given on Lease Act, No. 11 of 2023](https://www.lankapropertyweb.com/property-news/understanding-sri-lankas-new-lease-act-what-it-means-for-tenants-and-landlords/)** transformed landlord protection by introducing an **expedited court recovery mechanism**—allowing landlords to reclaim premises from non-compliant or holdover tenants within months rather than years.
@@ -68,7 +70,7 @@ If you live in London, Sydney, or Dubai, hiring a dedicated Colombo property man
 ### Four Non-Negotiable Rules Before Handing Over Your Keys
 1. **Set a written spending cap:** Require your manager to obtain your written approval on competitive quotes for any single repair exceeding an agreed threshold (for example, **USD 250–300** or LKR 75,000–100,000) ([Maison Ceylon](https://www.maisonceylon.com/property-management)).
 2. **Mandate quarterly or semi-annual video audits:** Insist on scheduled room-by-room photo or live WhatsApp video walkthroughs checking air-conditioning units, ceiling dampness, bathroom grouting, and kitchen appliances ([LPMS](https://www.lankapropertymanagementservices.com/)).
-3. **Run pre-monsoon preventative maintenance:** For standalone villas in [Nawala](/blog/inside-nawala-residential-lanes-vs-city-towers-colombo) or Battaramulla, schedule twice-yearly gutter clearing, roof/waterproofing inspections, air-con servicing, and pest control before the May and October monsoon peaks.
+3. **Run pre-monsoon preventative maintenance:** For standalone villas in [Nawala](/blog/inside-nawala-residential-lanes-vs-city-towers-colombo) or [Battaramulla](/neighborhoods/battaramulla), schedule twice-yearly gutter clearing, roof/waterproofing inspections, air-con servicing, and pest control before the May and October monsoon peaks.
 4. **Demand clean monthly statements:** Receive one itemised monthly PDF showing rent collected, municipal rates or maintenance paid, and net proceeds—making Sri Lankan rental income tax filing effortless.
 
 > **Buying a Colombo property to hold and lease from abroad?** Start with an asset designed for low-maintenance ownership—[complete our Private Consultation form on pantheraproperties.vip](https://www.pantheraproperties.vip/) or message us on WhatsApp (`+94 77 887 9643`) to shortlist lock-and-leave luxury apartments and turnkey corporate-grade residences.

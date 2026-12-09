@@ -32,7 +32,7 @@ openGraph:
 
 # Dehiwala vs Mount Lavinia: Coastal Suburbs for Short-Stay Income & Expat Tenants
 
-For overseas investors drawn to Indian Ocean views without paying **LKR 70,000+ per square foot** in [Colombo 03](/blog/colombo-03-vs-colombo-05-vs-colombo-07-overseas-investors), Colombo's southern coastal corridor offers an immediate value proposition. Administratively linked as one municipality immediately south of Wellawatte (Colombo 06), **Dehiwala** and **Mount Lavinia** sit less than two kilometres apart—yet they serve notably different tenant profiles and investment strategies ([Findit.lk Dehiwala](https://apps.findit.lk/areas/dehiwala)).
+For overseas investors drawn to Indian Ocean views without paying **LKR 70,000+ per square foot** in [Colombo 03](/blog/colombo-03-vs-colombo-05-vs-colombo-07-overseas-investors), Colombo's southern coastal corridor offers an immediate value proposition. Administratively linked as one municipality immediately south of Wellawatte (Colombo 06), **[Dehiwala](/neighborhoods/dehiwala)** and **[Mount Lavinia](/neighborhoods/mount-lavinia)** sit less than two kilometres apart—yet they serve notably different tenant profiles and investment strategies ([Findit.lk Dehiwala](https://apps.findit.lk/areas/dehiwala)).
 
 At [Panthera Properties](https://www.pantheraproperties.vip/), we see overseas buyers—particularly diaspora professionals and foreign condominium investors seeking accessible entry tickets—weighing these two coastal suburbs side by side. Here is how Dehiwala and Mount Lavinia compare on pricing, connectivity, expat long-let demand, and realistic short-stay returns in 2027.
 

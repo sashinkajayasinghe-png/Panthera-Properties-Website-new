@@ -32,7 +32,7 @@ openGraph:
 
 # Rajagiriya Investment Guide: Balancing 5–6% Rental Yields With Inner-Colombo Connectivity
 
-For overseas investors seeking reliable long-term rental income without paying the steep entry prices of Colombo 02, 03, or 07, **Rajagiriya** has quietly become Greater Colombo's strongest yield-to-connectivity sweet spot. Sitting immediately east of Borella and Cinnamon Gardens (Colombo 07), Rajagiriya bridges Colombo's central business district and Sri Jayawardenepura Kotte's administrative corridor—giving tenants rapid access in both directions while giving buyers substantially more living space per rupee.
+For overseas investors seeking reliable long-term rental income without paying the steep entry prices of Colombo 02, 03, or 07, **[Rajagiriya](/neighborhoods/rajagiriya)** has quietly become Greater Colombo's strongest yield-to-connectivity sweet spot. Sitting immediately east of Borella and Cinnamon Gardens ([Colombo 07](/neighborhoods/colombo-07)), Rajagiriya bridges Colombo's central business district and Sri Jayawardenepura Kotte's administrative corridor—giving tenants rapid access in both directions while giving buyers substantially more living space per rupee.
 
 At [Panthera Properties](https://www.pantheraproperties.vip/), we frequently pair Rajagiriya alongside [Colombo 05](/blog/colombo-03-vs-colombo-05-vs-colombo-07-overseas-investors) and neighbouring [Nawala](/blog/inside-nawala-residential-lanes-vs-city-towers-colombo) when building shortlists for overseas professionals, expatriate investors, and diaspora families. Here is what the latest market data reveals about investing in Rajagiriya in 2027.
 
@@ -96,7 +96,7 @@ Well-furnished **two- and three-bedroom apartments** in established full-amenity
 
 ## Request Our Rajagiriya Neighbourhood Brief
 
-Choosing the right tower and floor orientation in Rajagiriya makes the difference between a smooth 6% yield and a high-maintenance unit. At [Panthera Properties](https://www.pantheraproperties.vip/), we help overseas buyers compare real achieved rents, management-corporation records, and secondary-market resale liquidity across Rajagiriya, Nawala, and Colombo 1–15.
+Choosing the right tower and floor orientation in Rajagiriya makes the difference between a smooth 6% yield and a high-maintenance unit. At [Panthera Properties](https://www.pantheraproperties.vip/), we help overseas buyers compare real achieved rents, management-corporation records, and secondary-market resale liquidity across Rajagiriya, [Nawala](/neighborhoods/nawala), and Colombo 1–15.
 
 - **Request the Rajagiriya Neighbourhood Brief on WhatsApp:** `+94 77 887 9643`
 - **Explore Luxury Apartments & Colombo Suburbs:** [pantheraproperties.vip](https://www.pantheraproperties.vip/)

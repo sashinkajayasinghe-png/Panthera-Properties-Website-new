@@ -32,7 +32,7 @@ openGraph:
 
 # Luxury Apartment vs Suburban Villa in Colombo: A 5-Year Net Yield & Maintenance Comparison
 
-For Sri Lankan dual citizens and overseas diaspora families deploying **LKR 100 million or more** into Greater Colombo, the hardest decision is rarely *whether* to invest—it is **which asset class to choose**. Do you buy a lock-and-leave luxury apartment in Colombo 03, 05, or Rajagiriya for smoother corporate rental income, or a freehold suburban villa in Nawala or Battaramulla for underlying land appreciation and zero management-corporation fees?
+For Sri Lankan dual citizens and overseas diaspora families deploying **LKR 100 million or more** into Greater Colombo, the hardest decision is rarely *whether* to invest—it is **which asset class to choose**. Do you buy a lock-and-leave luxury apartment in [Colombo 03](/neighborhoods/colombo-03), 05, or [Rajagiriya](/neighborhoods/rajagiriya) for smoother corporate rental income, or a freehold suburban villa in [Nawala](/neighborhoods/nawala) or [Battaramulla](/neighborhoods/battaramulla) for underlying land appreciation and zero management-corporation fees?
 
 For foreign nationals without Sri Lankan citizenship, statutory law largely settles the choice upfront: freehold ownership is available for registered condominiums on any floor, whereas freehold land remains restricted (see our [2027 Guide to Foreign Property Ownership](/blog/can-foreigners-buy-property-in-sri-lanka-2027-guide)). For dual citizens—and foreign buyers weighing a condo against a 99-year villa lease—the real answer emerges only when you model **five years of net cash flow, maintenance, and capital preservation side by side**.
 

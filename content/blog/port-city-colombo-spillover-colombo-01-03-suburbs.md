@@ -60,20 +60,20 @@ Because Port City's own residential plots are still entering multi-year construc
 
 ## 1. Colombo 01 & Colombo 02: The Immediate Executive & Commercial Core
 
-No two wards sit closer to Port City's economic gravity than **Colombo 01 (Fort)** and **Colombo 02 (Slave Island & Union Place)**:
+No two wards sit closer to Port City's economic gravity than **[Colombo 01](/neighborhoods/colombo-01) (Fort)** and **[Colombo 02](/neighborhoods/colombo-02) (Slave Island & Union Place)**:
 
 - **Commercial office pull:** Companies registering inside Port City frequently maintain onshore client-facing teams, legal advisors, or BPO support desks in Colombo 01 and 02. Brand-new, BPO-ready Grade-A office floors in Colombo 01 ask around **USD 3 per sq ft (~LKR 1,050/sq ft per month)** on multi-year leases ([ikman.lk Colombo 1](https://ikman.lk/en/ad/a-grade-fully-furnished-bpo-ready-office-spaces-in-colombo-1-for-rent-for-rent-colombo)), supported by five-star corporate hospitality at **Shangri-La Colombo** and **ITC Ratnadipa**.
 - **Executive residential absorption:** As we detailed in our [Colombo 02 vs Colombo 04 comparison](/blog/colombo-02-vs-colombo-04-vertical-living-compared), Colombo 02 already holds the completed, move-in-ready inventory—**Cinnamon Life**, **The Residences at One Galle Face**, **Altair**, **447 Luna Tower**, **Capitol TwinPeaks**, and **TRI-ZEN**—that incoming Port City executives can lease immediately rather than waiting four to five years for new SEZ residential towers to top out.
 
 ## 2. Colombo 03 (Kollupitiya): Advisory Hub & Coastal Living
 
-Directly south of Galle Face Green, **Colombo 03** benefits from a double tailwind: it houses Sri Lanka's concentration of corporate law firms, accounting practices, embassies, and boutique commercial offices that service Port City entities, while offering established sea-view residential towers commanding strong USD-linked corporate rents (covered in our [Colombo 03 vs Colombo 05 vs Colombo 07 guide](/blog/colombo-03-vs-colombo-05-vs-colombo-07-overseas-investors)).
+Directly south of Galle Face Green, **[Colombo 03](/neighborhoods/colombo-03)** benefits from a double tailwind: it houses Sri Lanka's concentration of corporate law firms, accounting practices, embassies, and boutique commercial offices that service Port City entities, while offering established sea-view residential towers commanding strong USD-linked corporate rents (covered in our [Colombo 03 vs Colombo 05 vs Colombo 07 guide](/blog/colombo-03-vs-colombo-05-vs-colombo-07-overseas-investors)).
 
 ## 3. Rajagiriya & Inner Suburbs: Cost-Efficient Commercial & Workforce Spillover
 
 Port City's projected **10,000+ direct employment opportunities** will not all live in USD 2,400/month waterfront apartments. Mid-to-senior software engineers, financial analysts, and operations managers—as well as back-office BPO firms seeking large 10,000–15,000 sq ft commercial floor plates at lower rents than Fort—naturally spill east along Baseline Road and Borella into **[Rajagiriya](/blog/rajagiriya-investment-guide-rental-yields-colombo)**, **[Nawala](/blog/inside-nawala-residential-lanes-vs-city-towers-colombo)**, and **[Battaramulla](/blog/battaramulla-pelawatte-suburban-property-investment-guide)**. For yield-driven overseas investors, this suburban corridor captures Port City's employment growth at **half the entry price per square foot** of Colombo 02.
 
-> **Evaluating commercial spaces or executive apartments near the Port City corridor?** Explore Panthera's **[Commercial Properties](https://www.pantheraproperties.vip/)** and **Luxury Apartments** collections, or message us on WhatsApp (`+94 77 887 9643`) for an off-market Colombo 01–03 and Rajagiriya commercial brief.
+> **Evaluating commercial spaces or executive apartments near the Port City corridor?** Explore Panthera's **[Commercial Properties](https://www.pantheraproperties.vip/)** and **Luxury Apartments** collections, or message us on WhatsApp (`+94 77 887 9643`) for an off-market Colombo 01–03 and [Rajagiriya](/neighborhoods/rajagiriya) commercial brief.
 
 ## Inside Port City vs Adjacent Colombo: Key Investor Trade-Offs
 

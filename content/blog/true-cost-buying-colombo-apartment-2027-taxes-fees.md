@@ -32,7 +32,7 @@ openGraph:
 
 # The True Cost of Buying a Colombo Apartment in 2027: Stamp Duty, VAT, Legal Fees & CGT Explained
 
-When overseas investors compare luxury apartments in Colombo 03, Colombo 05, or Colombo 07 against regional markets such as Dubai, Bangkok, or Kuala Lumpur, the headline price per square foot only tells half the story. Two apartments both marketed at **LKR 100 million** can differ by more than **LKR 18 million** in actual cash required at completion depending on whether you are buying a secondary resale unit from an individual or a brand-new unit from a VAT-registered developer.
+When overseas investors compare luxury apartments in [Colombo 03](/neighborhoods/colombo-03), [Colombo 05](/neighborhoods/colombo-05), or [Colombo 07](/neighborhoods/colombo-07) against regional markets such as Dubai, Bangkok, or Kuala Lumpur, the headline price per square foot only tells half the story. Two apartments both marketed at **LKR 100 million** can differ by more than **LKR 18 million** in actual cash required at completion depending on whether you are buying a secondary resale unit from an individual or a brand-new unit from a VAT-registered developer.
 
 At [Panthera Properties](https://www.pantheraproperties.vip/), we prepare a line-by-line acquisition cost sheet before any overseas client submits an offer. Below is the transparent 2027 guide to every statutory tax, registry charge, and professional fee involved in buying—and eventually selling—a Colombo apartment.
 

@@ -36,6 +36,8 @@ One of the most common pitches overseas buyers hear when evaluating a Colombo ap
 
 In Colombo, **gross revenue is not net yield**. Once you account for rising listing supply, monsoon seasonality, air-conditioning electricity costs, platform commissions, linen turnarounds, and a local hospitality manager, a well-placed **12-month corporate or expatriate lease** frequently outperforms an average Airbnb—with a fraction of the wear and tear. At [Panthera Properties](https://www.pantheraproperties.vip/), we walk overseas buyers through real operating numbers before they choose a rental strategy. For a longer holding period, compare the [five-year costs and rental income of an apartment and a suburban villa](/blog/luxury-apartment-vs-suburban-villa-colombo-5-year-comparison).
 
+For further location context, explore Panthera’s neighbourhood pages for [Mount Lavinia](/neighborhoods/mount-lavinia).
+
 ## What Live Colombo Short-Stay Data Actually Shows
 
 Before modelling returns, look at what independent short-term rental trackers reported for Colombo through late 2026:
@@ -47,7 +49,7 @@ The gap between those two benchmarks highlights the core truth of Colombo short-
 
 ## Side-by-Side Net Yield Reality Check: LKR 100M Colombo Apartment
 
-Assume an overseas investor owns a completed, furnished two- or three-bedroom luxury resale apartment in **Colombo 03, Colombo 05, or Rajagiriya** with a total acquisition outlay of **LKR 105,500,000** (LKR 100M purchase price plus ~5.5% stamp duty and legal fees—see our [2027 True Cost \& Tax Guide](/blog/true-cost-buying-colombo-apartment-2027-taxes-fees)). Compare a **12-month corporate lease** against an **upper-tier professionally managed short-stay** (assuming 60% occupancy at LKR 24,000/night):
+Assume an overseas investor owns a completed, furnished two- or three-bedroom luxury resale apartment in **[Colombo 03](/neighborhoods/colombo-03), [Colombo 05](/neighborhoods/colombo-05), or [Rajagiriya](/neighborhoods/rajagiriya)** with a total acquisition outlay of **LKR 105,500,000** (LKR 100M purchase price plus ~5.5% stamp duty and legal fees—see our [2027 True Cost \& Tax Guide](/blog/true-cost-buying-colombo-apartment-2027-taxes-fees)). Compare a **12-month corporate lease** against an **upper-tier professionally managed short-stay** (assuming 60% occupancy at LKR 24,000/night):
 
 | Annual Financial Line Item | 12-Month Corporate / Expat Lease | Managed Short-Stay *(60% Occupancy · LKR 24k/night)* |
 | :--- | :--- | :--- |

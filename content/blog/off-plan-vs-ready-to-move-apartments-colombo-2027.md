@@ -38,6 +38,8 @@ According to the Central Bank of Sri Lanka's [Q2 2026 Real Estate Market Analysi
 
 At [Panthera Properties](https://www.pantheraproperties.vip/), we show clients both options side by side on net numbers before they commit. Here is how off-plan and ready-to-move apartments compare across Colombo and its suburbs.
 
+For further location context, explore Panthera’s neighbourhood pages for [Colombo 05](/neighborhoods/colombo-05) and [Colombo 02](/neighborhoods/colombo-02).
+
 ## Side-by-Side Comparison: Off-Plan vs Ready-to-Move Resale
 
 | Investor Factor | Off-Plan Developer Launch | Ready-to-Move Secondary Resale *(Individual Seller)* |
@@ -73,7 +75,7 @@ Sri Lanka's Construction Purchasing Managers' Index stood at **57.8 in September
 Despite the clear advantages of ready stock for cash-ready investors, off-plan remains a smart tool in three scenarios:
 
 - **Staged cash-flow accumulation:** If you earn a strong overseas income in GBP, USD, EUR, or AUD and prefer deploying capital gradually over **24 to 48 months** rather than wiring LKR 100M+ upfront, a developer's milestone payment schedule acts as disciplined forced savings.
-- **First pick of rare layouts:** Early-stage reservations let you secure top-floor corner sea views, unobstructed wetland outlooks in Rajagiriya, or dual-key layouts that rarely appear on the secondary market later.
+- **First pick of rare layouts:** Early-stage reservations let you secure top-floor corner sea views, unobstructed wetland outlooks in [Rajagiriya](/neighborhoods/rajagiriya), or dual-key layouts that rarely appear on the secondary market later.
 - **Tier-1 institutional developers:** When backed by a financially strong, publicly listed or blue-chip Sri Lankan developer with an impeccable history of delivering on schedule and issuing deeds promptly, early-bird launch pricing can capture genuine appreciation by handover—particularly in emerging corridors such as [Port City Colombo's spillover belt](/blog/port-city-colombo-spillover-colombo-01-03-suburbs).
 
 ## Five Checks Before Signing Any Off-Plan SPA

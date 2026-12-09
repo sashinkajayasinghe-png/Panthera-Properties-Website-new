@@ -32,9 +32,11 @@ openGraph:
 
 # The Overseas Buyer's Due Diligence Checklist: Title Deeds, COC, Street Lines & Management Corps
 
-Buying an apartment in Colombo 02 or a private courtyard villa in Nawala from abroad can be remarkably smooth—provided you never skip legal due diligence. Unlike jurisdictions that rely purely on a state-guaranteed central title register, Sri Lanka's predominant property framework operates under the **Registration of Documents Ordinance** (a deed-registration system), meaning the legal burden rests on the buyer and their conveyancing notary to verify an unbroken, marketable chain of title ([RG Chambers](https://ramyachandrachambers.com/land-registry-title-search-sri-lanka.html); [Neelakandan & Neelakandan, June 2026](https://neelakandan.lk/insights/what-every-company-must-verify-before-buying-land-in-sri-lanka)).
+Buying an apartment in [Colombo 02](/neighborhoods/colombo-02) or a private courtyard villa in [Nawala](/neighborhoods/nawala) from abroad can be remarkably smooth—provided you never skip legal due diligence. Unlike jurisdictions that rely purely on a state-guaranteed central title register, Sri Lanka's predominant property framework operates under the **Registration of Documents Ordinance** (a deed-registration system), meaning the legal burden rests on the buyer and their conveyancing notary to verify an unbroken, marketable chain of title ([RG Chambers](https://ramyachandrachambers.com/land-registry-title-search-sri-lanka.html); [Neelakandan & Neelakandan, June 2026](https://neelakandan.lk/insights/what-every-company-must-verify-before-buying-land-in-sri-lanka)).
 
 At [Panthera Properties](https://www.pantheraproperties.vip/), we encourage every overseas investor to instruct an independent Sri Lankan attorney-at-law and notary public before paying a substantial deposit. Below is the complete 2027 due diligence checklist covering land, standalone houses, and condominium apartments across Colombo and its suburbs.
+
+For further location context, explore Panthera’s neighbourhood pages for [Battaramulla](/neighborhoods/battaramulla).
 
 ## Master Due Diligence Checklist at a Glance
 

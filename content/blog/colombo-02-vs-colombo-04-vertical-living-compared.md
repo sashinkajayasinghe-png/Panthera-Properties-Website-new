@@ -32,7 +32,7 @@ openGraph:
 
 # Colombo 02 (Union Place & Slave Island) vs Colombo 04 (Bambalapitiya): Vertical Living Compared
 
-While [Colombo 03, Colombo 05, and Colombo 07](/blog/colombo-03-vs-colombo-05-vs-colombo-07-overseas-investors) often dominate first-time investor shortlists, two neighbouring central wards represent the sharpest contrast in Colombo's apartment market today: **Colombo 02 (Union Place, Slave Island & the Galle Face waterfront)** and **Colombo 04 (Bambalapitiya)**.
+While [Colombo 03, Colombo 05, and Colombo 07](/blog/colombo-03-vs-colombo-05-vs-colombo-07-overseas-investors) often dominate first-time investor shortlists, two neighbouring central wards represent the sharpest contrast in Colombo's apartment market today: **[Colombo 02](/neighborhoods/colombo-02) (Union Place, Slave Island & the Galle Face waterfront)** and **[Colombo 04](/neighborhoods/colombo-04) (Bambalapitiya)**.
 
 Both sit inside Colombo's core vertical-living corridor, yet they serve completely different capital strategies. Colombo 02 is the epicentre of Sri Lanka's brand-new, master-planned luxury skyline—home to integrated retail, five-star hospitality, and flagship towers overlooking Beira Lake and the Indian Ocean ([Axe Realty](https://axerealty.lk/location/colombo-02-apartments-for-sale-rent/)). Colombo 04, positioned immediately south of Kollupitiya between Galle Road and Marine Drive, is an established, walkable coastal-urban neighbourhood where lower entry prices quietly generate some of the most resilient percentage yields in central Colombo.
 

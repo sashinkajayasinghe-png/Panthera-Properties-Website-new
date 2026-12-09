@@ -42,8 +42,8 @@ Before underwriting any commercial acquisition, benchmark achievable asking rent
 
 | Colombo Commercial Corridor | Typical Median Office Rent / sq ft / Month | Prime / Grade-A & BPO-Ready Ceiling | Typical Tenant Profile |
 | :--- | :--- | :--- | :--- |
-| **Colombo 01 (Fort & Galle Face)** | Prime CBD commercial core | **LKR 650 – 1,050 / sq ft** *(~USD 2.00 – 3.00/sq ft)* | Banks, regional HQs, Port City advisory & BPO floors |
-| **Colombo 07 (Cinnamon Gardens)** | **LKR 340 / sq ft** *(highest ward median)* | Up to LKR 1,000 / sq ft *(boutique executive HQs)* | Embassies, wealth managers, specialist clinics & law firms |
+| **[Colombo 01](/neighborhoods/colombo-01) (Fort & Galle Face)** | Prime CBD commercial core | **LKR 650 – 1,050 / sq ft** *(~USD 2.00 – 3.00/sq ft)* | Banks, regional HQs, Port City advisory & BPO floors |
+| **[Colombo 07](/neighborhoods/colombo-07) (Cinnamon Gardens)** | **LKR 340 / sq ft** *(highest ward median)* | Up to LKR 1,000 / sq ft *(boutique executive HQs)* | Embassies, wealth managers, specialist clinics & law firms |
 | **Colombo 03 (Kollupitiya)** | **LKR 330 / sq ft** | LKR 400 – 930 / sq ft *(Galle Rd & Grade-A towers)* | Corporate law, consulting, airlines & MNC branches |
 | **Colombo 02 (Union Place & Slave Island)** | **LKR 325 / sq ft** | LKR 650+ / sq ft *(Grade-A integrated towers)* | Financial services, tech, maritime & Port City spillover |
 | **Colombo 04 & 05 (Bambalapitiya / Havelock)** | **LKR 205 – 220 / sq ft** | LKR 330 – 440 / sq ft *(main-road showrooms & offices)* | IT firms, healthcare, retail showrooms & mid-size corporates |
@@ -92,7 +92,7 @@ Just as with residential property (covered in our [2027 Guide to Foreign Propert
 Generally yes on a gross cash-flow basis—especially for well-parked, Grade-A or BPO-ready office floors leased to corporate tenants on 3- to 5-year terms. However, commercial assets carry longer re-letting void periods (often 3 to 6 months when a major tenant departs) and higher entry tickets, making tenant credit quality and parking ratios critical.
 
 ### Are converted houses in Colombo 03, 05, or 07 good commercial investments?
-Converted commercial houses on prestigious lanes in Colombo 03, 05, and 07 attract boutique agencies, specialist clinics, embassies, and family offices—and offer dual citizens underlying freehold land appreciation. Always verify commercial assessment rates, municipal zoning, and off-street parking capacity before buying.
+Converted commercial houses on prestigious lanes in [Colombo 03](/neighborhoods/colombo-03), 05, and 07 attract boutique agencies, specialist clinics, embassies, and family offices—and offer dual citizens underlying freehold land appreciation. Always verify commercial assessment rates, municipal zoning, and off-street parking capacity before buying.
 
 ### What taxes apply when buying and later selling a commercial property in Colombo?
 Standard Western Province transfer stamp duty (**4%** above LKR 100,000) applies on purchase, VAT (18%) applies if purchasing from a VAT-registered commercial seller/developer, and individual **Capital Gains Tax (15% effective June 2026)** applies on profitable exits (see our [2027 True Cost \& Tax Guide](/blog/true-cost-buying-colombo-apartment-2027-taxes-fees)). Always confirm corporate vs individual tax structuring with a Sri Lankan chartered accountant.

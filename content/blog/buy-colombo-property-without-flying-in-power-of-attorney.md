@@ -36,6 +36,8 @@ For Sri Lankan professionals in London, Sydney, Dubai, or Toronto—and foreign 
 
 However, Sri Lanka tightened its rules under the [Powers of Attorney (Amendment) Act, No. 28 of 2022](https://www.parliament.lk/uploads/acts/gbills/english/6266.pdf) and subsequent 2024 updates. Missing a single statutory formality—such as omitting the land's prior volume-and-folio reference or letting the **three-month registration window** lapse—can stall a closing completely. At [Panthera Properties](https://www.pantheraproperties.vip/), we coordinate remote viewings alongside your bank and conveyancing notary so every legal step runs cleanly in sequence.
 
+For further location context, explore Panthera’s neighbourhood pages for [Colombo 02](/neighborhoods/colombo-02) and [Colombo 05](/neighborhoods/colombo-05).
+
 ## The Five-Stage Remote Buying Workflow
 
 | Stage | What Happens Remotely | Typical Timing | Key Risk Prevented |
@@ -55,7 +57,7 @@ Edited promotional reels hide more than they reveal. When buying remotely in [Co
 - **Test water pressure, glazing & natural light:** Ask the agent to open balcony doors (to hear street noise), run taps, check ceiling corners for damp or monsoon staining, and film at peak afternoon sun if the unit faces west.
 - **Review original documents on screen:** Request scans of the floor plan, latest Management Corporation fee invoice, and Certificate of Conformity (COC) before making a formal offer.
 
-> **Want to walk through a Colombo apartment or villa live from abroad?** [Message Panthera Properties on WhatsApp (+94 77 887 9643)](https://www.pantheraproperties.vip/) to book a private, unedited **Live Remote Video Viewing** across our Colombo 1–15 and suburban portfolio—including *Seedevi Nawala*.
+> **Want to walk through a Colombo apartment or villa live from abroad?** [Message Panthera Properties on WhatsApp (+94 77 887 9643)](https://www.pantheraproperties.vip/) to book a private, unedited **Live Remote Video Viewing** across our Colombo 1–15 and suburban portfolio—including *Seedevi [Nawala](/neighborhoods/nawala)*.
 
 ## Stage 2: Appointing an Independent Conveyancing Notary & Opening Your IIA
 
