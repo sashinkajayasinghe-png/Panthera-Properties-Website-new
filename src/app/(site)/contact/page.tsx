@@ -8,7 +8,7 @@ import { PageHero } from "@/components/layout/PageHero";
 import { LeadForm } from "@/components/forms/LeadForm";
 
 export const metadata = pageMetadata(
-  "Contact Panthera Properties — Colombo Property Enquiries",
+  "Colombo Property Enquiries",
   "Call or WhatsApp Panthera Properties to request a viewing, discuss buying in Colombo or enquire about listing your property for sale.",
   "/contact",
 );
