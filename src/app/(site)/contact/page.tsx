@@ -8,8 +8,8 @@ import { PageHero } from "@/components/layout/PageHero";
 import { LeadForm } from "@/components/forms/LeadForm";
 
 export const metadata = pageMetadata(
-  "Contact Our Colombo Real Estate Agents",
-  "Call or WhatsApp Panthera Properties to arrange a viewing, discuss buying a property or list a home, plot of land or commercial space in Colombo and its suburbs.",
+  "Contact Panthera Properties — Colombo Property Enquiries",
+  "Call or WhatsApp Panthera Properties to request a viewing, discuss buying in Colombo or enquire about listing your property for sale.",
   "/contact",
 );
 
