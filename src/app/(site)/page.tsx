@@ -14,7 +14,7 @@ import { Consultation } from "@/components/home/Consultation";
 
 export const metadata = pageMetadata(
   "Colombo Real Estate Agents",
-  "Explore houses, villas, apartments, land and commercial property across Colombo 1–15 and the suburbs. Browse neighbourhood guides or arrange a private viewing.",
+  "Buying or selling property in Colombo? Get help shortlisting homes, arranging viewings or marketing your property with Panthera Properties.",
   "/",
 );
 
