@@ -97,9 +97,10 @@ const metadata = result.data;
         ),
       };
     })
-    .filter((post): post is BlogPost => post !== null)
+    .filter((post) => post !== null)
 .filter((post) => !post.draft && post.date <= today)
-    .sort((a, b) => b.date.localeCompare(a.date));
+.sort((a, b) => b.date.localeCompare(a.date));
+
 }
 
 export function getPostBySlug(slug: string) {
