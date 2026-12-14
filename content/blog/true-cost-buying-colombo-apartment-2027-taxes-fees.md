@@ -1,9 +1,8 @@
 ---
 title: "The True Cost of Buying a Colombo Apartment in 2027: Stamp Duty, VAT, Legal Fees & CGT Explained"
 slug: "true-cost-buying-colombo-apartment-2027-taxes-fees"
-metaTitle: "Cost of Buying an Apartment in Colombo 2027: Stamp Duty, VAT, Legal Fees & CGT | Panthera Properties"
-metaDescription: "A transparent 2027 cost breakdown for overseas buyers purchasing a Colombo apartment—worked LKR 100M example covering 4% stamp duty, 18% VAT on developer sales vs resale, notary fees, and 15% CGT."
-excerpt: "The headline asking price on a Colombo apartment is never the final cheque. Here is a rupee-by-rupee 2027 breakdown of Western Province stamp duty, VAT, SSCL, notarial fees, and Sri Lanka's 15% capital gains tax—with a worked LKR 100 million example."
+metaTitle: "Cost of Buying a Colombo Apartment in 2027"
+metaDescription: "See how stamp duty, VAT and legal fees can affect the cost of a Colombo apartment, with a worked example on an LKR 100 million purchase."
 primaryKeyword: "stamp duty capital gains tax sri lanka property"
 secondaryKeywords:
   - "cost of buying an apartment in Colombo 2027"
