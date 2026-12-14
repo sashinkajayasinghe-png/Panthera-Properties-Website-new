@@ -12,7 +12,7 @@ const BlogSchema = z.object({
   slug: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),
   metaTitle: z.string().min(1),
   metaDescription: z.string().min(1),
-  excerpt: z.string().min(1),
+  excerpt: z.string().min(1).optional(),
   primaryKeyword: z.string().optional(),
   secondaryKeywords: z.array(z.string()).default([]),
   author: z.string().default("Panthera Properties"),
@@ -79,6 +79,7 @@ const metadata = result.data;
 
       return {
         ...metadata,
+        excerpt: metadata.excerpt ?? metadata.metaDescription,
         date: metadata.publishedAt,
         updatedDate: metadata.updatedAt,
         seoTitle: metadata.metaTitle,
