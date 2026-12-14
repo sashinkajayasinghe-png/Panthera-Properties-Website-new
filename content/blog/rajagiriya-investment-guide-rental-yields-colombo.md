@@ -1,8 +1,8 @@
 ---
 title: "Rajagiriya Investment Guide: Balancing 5–6% Rental Yields With Inner-Colombo Connectivity"
 slug: "rajagiriya-investment-guide-rental-yields-colombo"
-metaTitle: "Rajagiriya Apartments Rental Yield & Property Investment Guide 2027 | Panthera Properties"
-metaDescription: "A 2027 overseas investor guide to Rajagiriya, Colombo—comparing 5–6%+ apartment rental yields, LKR 47k–52k/sq ft pricing vs Colombo 03/05, top condo developments, and tenant demand."
+metaTitle: "Rajagiriya Apartment Investment & Rental Yields"
+metaDescription: "Explore Rajagiriya apartment prices, rental yields and tenant demand, and compare the suburb with Colombo 03 and Colombo 05."
 excerpt: "Positioned directly beside Borella, Colombo 07, and the Parliament corridor, Rajagiriya delivers noticeably more square footage per rupee than central Colombo while maintaining steady corporate, diplomatic, and professional rental demand."
 primaryKeyword: "rajagiriya apartments rental yield"
 secondaryKeywords:
