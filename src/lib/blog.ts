@@ -56,7 +56,14 @@ export function getAllPosts(): BlogPost[] {
       );
 
       const { data, content } = matter(raw);
-      const metadata = BlogSchema.parse(data);
+     const result = BlogSchema.safeParse(data);
+
+if (!result.success) {
+  console.error(`Invalid blog metadata: ${file}`, result.error);
+  return null;
+}
+
+const metadata = result.data;
 
       if (file !== `${metadata.slug}.md`) {
         throw new Error(
@@ -90,7 +97,8 @@ export function getAllPosts(): BlogPost[] {
         ),
       };
     })
-    .filter((post) => !post.draft && post.date <= today)
+    .filter((post): post is BlogPost => post !== null)
+.filter((post) => !post.draft && post.date <= today)
     .sort((a, b) => b.date.localeCompare(a.date));
 }
 
