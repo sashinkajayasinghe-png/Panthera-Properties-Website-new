@@ -3,6 +3,7 @@ title: "The True Cost of Buying a Colombo Apartment in 2027: Stamp Duty, VAT, Le
 slug: "true-cost-buying-colombo-apartment-2027-taxes-fees"
 metaTitle: "Cost of Buying a Colombo Apartment in 2027"
 metaDescription: "See how stamp duty, VAT and legal fees can affect the cost of a Colombo apartment, with a worked example on an LKR 100 million purchase."
+excerpt: "Understand the costs associated with buying a Colombo apartment, including stamp duty, VAT, legal fees and other financial considerations."
 primaryKeyword: "stamp duty capital gains tax sri lanka property"
 secondaryKeywords:
   - "cost of buying an apartment in Colombo 2027"
