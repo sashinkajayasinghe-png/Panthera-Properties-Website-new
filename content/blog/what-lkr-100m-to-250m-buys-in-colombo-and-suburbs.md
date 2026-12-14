@@ -2,8 +2,7 @@
 title: "What LKR 100M to 250M Buys in Colombo & Suburbs Today (With Real Trade-Offs)"
 slug: "what-lkr-100m-to-250m-buys-in-colombo-and-suburbs"
 metaTitle: "What LKR 100M–250M Buys in Colombo & Its Suburbs"
-metaDescription: "Compare what LKR 100M to 250M could buy across Colombo and its suburbs, from a city apartment to a family villa in Nawala or Battaramulla."in 2027—comparing luxury apartments, suburban villas, yields, and trade-offs."
-excerpt: "In Greater Colombo, LKR 100 million to LKR 250 million sits at the most versatile sweet spot in the market—buying either a prime sea-view apartment in Colombo 02–07 or a generous four-bedroom private villa in Nawala or Battaramulla."
+metaDescription: "Compare what LKR 100M to 250M could buy across Colombo and its suburbs, from a city apartment to a family villa in Nawala or Battaramulla."
 primaryKeyword: "luxury property colombo 100 million"
 secondaryKeywords:
   - "what 100 million LKR buys in Colombo real estate"
