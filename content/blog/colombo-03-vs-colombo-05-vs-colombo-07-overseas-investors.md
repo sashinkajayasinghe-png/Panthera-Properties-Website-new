@@ -3,6 +3,7 @@ title: "Colombo 03 vs Colombo 05 vs Colombo 07: Where Should Overseas Investors 
 slug: "colombo-03-vs-colombo-05-vs-colombo-07-overseas-investors"
 metaTitle: "Colombo 03 vs 05 vs 07 — Where Should Overseas Buyers Buy?"
 metaDescription: "Compare Kollupitiya, Havelock Town and Cinnamon Gardens for an overseas purchase. See how rental demand, location and long-term value differ."
+excerpt: "Compare Colombo 03, Colombo 05 and Colombo 07 for overseas property investment, including rental demand, connectivity and long-term resale potential."
 primaryKeyword: "best area to buy apartment colombo"
 secondaryKeywords:
   - "Colombo 03 apartments for sale investment"
