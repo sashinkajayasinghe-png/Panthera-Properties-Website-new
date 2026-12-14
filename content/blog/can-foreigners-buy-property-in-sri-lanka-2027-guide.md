@@ -1,8 +1,8 @@
 ---
 title: "Can Foreigners Buy Property in Sri Lanka? The Complete 2027 Guide to Condos, Land & Dual Citizens"
 slug: "can-foreigners-buy-property-in-sri-lanka-2027-guide"
-metaTitle: "Can Foreigners Buy Property in Sri Lanka? 2027 Guide to Condos, Land & Dual Citizens | Panthera Properties"
-metaDescription: "A clear 2027 guide for overseas investors buying property in Colombo and its suburbs—covering freehold condominiums, 99-year land leases, dual-citizen exemptions, IIA repatriation, and taxes."
+metaTitle: "Can Foreigners Buy Property in Sri Lanka? 2027 Guide"
+metaDescription: "Learn what overseas buyers and dual citizens should check before buying in Sri Lanka, including condo ownership, land restrictions and investment accounts." condominiums, 99-year land leases, dual-citizen exemptions, IIA repatriation, and taxes."
 excerpt: "Everything overseas investors, expatriate executives, and Sri Lankan dual citizens need to know about freehold condominium ownership, land restrictions, Inward Investment Accounts, taxes, and prime Colombo micro-markets in 2027."
 primaryKeyword: "can foreigners buy property in sri lanka"
 secondaryKeywords:
