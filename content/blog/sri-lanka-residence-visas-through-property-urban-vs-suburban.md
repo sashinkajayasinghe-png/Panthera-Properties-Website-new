@@ -3,6 +3,7 @@ title: "Sri Lanka Residence Visas Through Property: Urban vs Suburban Thresholds
 slug: "sri-lanka-residence-visas-through-property-urban-vs-suburban"
 metaTitle: "Sri Lanka Residence Visas Through Property | 2027 Guide"
 metaDescription: "Compare urban and suburban property routes discussed in the guide, including investment thresholds, banking steps, and costs to check before buying."
+excerpt: "Understand the costs associated with buying a Colombo apartment, including stamp duty, VAT, legal fees and other financial considerations."
 primaryKeyword: "sri lanka residence visa property investment"
 secondaryKeywords:
   - "Sri Lanka 10 year residence visa apartment"
