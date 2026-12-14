@@ -1,9 +1,8 @@
 ---
 title: "Inside Nawala: Why Quiet Residential Lanes Outperform Crowded City Towers for Family Buyers"
 slug: "inside-nawala-residential-lanes-vs-city-towers-colombo"
-metaTitle: "Nawala Houses & Villas for Sale: Family & Diaspora Investment Guide 2027 | Panthera Properties"
-metaDescription: "Explore why Nawala's quiet residential lanes—minutes from Colombo 05 and 07—outperform dense city towers for family buyers and Sri Lankan dual citizens, with 2027 land prices, yields, and a spotlight on Seedevi Nawala."
-excerpt: "Positioned between Colombo 05 and Sri Jayawardenepura Kotte, Nawala pairs tree-lined residential privacy with immediate access to leading hospitals and city corridors—making it a standout suburban market for diaspora families and long-term investors."
+metaTitle: "Nawala Homes vs Colombo Apartments for Families"
+metaDescription: "Compare a family home on a quiet Nawala lane with an apartment in a Colombo tower. Weigh space, privacy and access to everyday amenities."
 primaryKeyword: "nawala houses for sale investment"
 secondaryKeywords:
   - "Nawala land prices per perch 2027"
