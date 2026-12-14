@@ -3,6 +3,7 @@ title: "How the Inward Investment Account (IIA) Protects Your Exit When Buying C
 slug: "inward-investment-account-iia-colombo-real-estate"
 metaTitle: "Sri Lanka Inward Investment Accounts for Property Buyers"
 metaDescription: "Learn how an Inward Investment Account can help overseas buyers route funds into Sri Lanka and repatriate rental income or sale proceeds."
+excerpt: "Understand how Inward Investment Accounts support overseas property purchases in Sri Lanka and the repatriation of rental income and sale proceeds."
 primaryKeyword: "inward investment account sri lanka property"
 secondaryKeywords:
   - "repatriate property sale proceeds Sri Lanka"
