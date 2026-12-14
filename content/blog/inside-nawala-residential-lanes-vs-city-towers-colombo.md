@@ -3,6 +3,7 @@ title: "Inside Nawala: Why Quiet Residential Lanes Outperform Crowded City Tower
 slug: "inside-nawala-residential-lanes-vs-city-towers-colombo"
 metaTitle: "Nawala Homes vs Colombo Apartments for Families"
 metaDescription: "Compare a family home on a quiet Nawala lane with an apartment in a Colombo tower. Weigh space, privacy and access to everyday amenities."
+excerpt: "Explore why Nawala's quiet residential lanes, spacious homes and convenient location appeal to families considering alternatives to Colombo's apartment towers."
 primaryKeyword: "nawala houses for sale investment"
 secondaryKeywords:
   - "Nawala land prices per perch 2027"
