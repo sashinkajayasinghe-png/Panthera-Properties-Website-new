@@ -1,8 +1,8 @@
 ---
 title: "Colombo Apartment Prices Rose While Sales Slowed: What That Means for Cash-Ready Buyers"
 slug: "colombo-apartment-prices-vs-sales-volume-2027-outlook"
-metaTitle: "Colombo Real Estate Market Outlook 2027: Prices vs Sales Volume | Panthera Properties"
-metaDescription: "Central Bank of Sri Lanka Q1–Q2 2026 data shows Colombo condominium prices rising while transaction volumes slowed. Learn why cash-ready overseas buyers hold rare negotiating leverage in 2027."
+metaTitle: "Colombo Apartment Prices & Sales Outlook for 2027"
+metaDescription: "See how Colombo apartment prices and sales volumes moved in 2026 and what those trends could mean for buyers negotiating in 2027."
 excerpt: "Official Central Bank of Sri Lanka figures reveal a classic divergence in Colombo property: asking prices and land valuations keep climbing, yet sales volumes have cooled—creating a quiet negotiation window for cash-ready overseas and diaspora buyers."
 primaryKeyword: "colombo real estate market outlook 2027"
 secondaryKeywords:
