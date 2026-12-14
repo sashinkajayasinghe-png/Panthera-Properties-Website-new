@@ -1,9 +1,8 @@
 ---
 title: "How the Inward Investment Account (IIA) Protects Your Exit When Buying Colombo Real Estate"
 slug: "inward-investment-account-iia-colombo-real-estate"
-metaTitle: "Inward Investment Account (IIA) Sri Lanka Property Guide: Repatriating Funds | Panthera Properties"
-metaDescription: "Learn how Sri Lanka's Inward Investment Account (IIA) works for overseas property buyers in Colombo—step-by-step bank routing, required documents, IIA vs PFCA rules, and legal repatriation of rent and resale proceeds."
-excerpt: "Your ability to repatriate rental income and resale proceeds from Sri Lanka is decided before you sign a deed. Here is the practical 2027 guide to opening and routing Colombo property funds through an Inward Investment Account (IIA)."
+metaTitle: "Sri Lanka Inward Investment Accounts for Property Buyers"
+metaDescription: "Learn how an Inward Investment Account can help overseas buyers route funds into Sri Lanka and repatriate rental income or sale proceeds."
 primaryKeyword: "inward investment account sri lanka property"
 secondaryKeywords:
   - "repatriate property sale proceeds Sri Lanka"
