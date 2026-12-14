@@ -1,9 +1,8 @@
 ---
 title: "Sri Lanka Residence Visas Through Property: Urban vs Suburban Thresholds Explained"
 slug: "sri-lanka-residence-visas-through-property-urban-vs-suburban"
-metaTitle: "Sri Lanka Residence Visa Through Property Investment (2027 Guide) | Panthera Properties"
-metaDescription: "Compare Sri Lanka's urban (USD 200,000 / USD 150,000) and suburban (USD 75,000) property residence visa thresholds, the Investor Visa IIA-to-VPFCA banking route, fees, and Colombo buying strategy."
-excerpt: "Buying a qualifying condominium in Colombo or its suburbs can support a 5- or 10-year Sri Lankan residence visa—provided your funds follow the exact IIA-to-VPFCA banking channel. Here is how the urban, suburban, and investor visa pathways compare in 2027."
+metaTitle: "Sri Lanka Residence Visas Through Property | 2027 Guide"
+metaDescription: "Compare urban and suburban property routes discussed in the guide, including investment thresholds, banking steps, and costs to check before buying."
 primaryKeyword: "sri lanka residence visa property investment"
 secondaryKeywords:
   - "Sri Lanka 10 year residence visa apartment"
