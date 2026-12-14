@@ -1,9 +1,8 @@
 ---
 title: "Colombo 03 vs Colombo 05 vs Colombo 07: Where Should Overseas Investors Buy First?"
 slug: "colombo-03-vs-colombo-05-vs-colombo-07-overseas-investors"
-metaTitle: "Colombo 03 vs Colombo 05 vs Colombo 07: Best Area to Buy an Apartment in Colombo | Panthera Properties"
-metaDescription: "Compare Colombo 03 (Kollupitiya), Colombo 05 (Havelock Town), and Colombo 07 (Cinnamon Gardens) for overseas real estate investors—2027 apartment prices, rental demand, and capital preservation."
-excerpt: "A street-level comparison of Colombo's three most sought-after residential wards for overseas buyers, weighing sea-view rental liquidity in Kollupitiya, integrated community demand in Havelock Town, and generational capital preservation in Cinnamon Gardens."
+metaTitle: "Colombo 03 vs 05 vs 07 — Where Should Overseas Buyers Buy?"
+metaDescription: "Compare Kollupitiya, Havelock Town and Cinnamon Gardens for an overseas purchase. See how rental demand, location and long-term value differ."
 primaryKeyword: "best area to buy apartment colombo"
 secondaryKeywords:
   - "Colombo 03 apartments for sale investment"
