@@ -1,8 +1,8 @@
 ---
 title: "Dehiwala vs Mount Lavinia: Coastal Suburbs for Short-Stay Income & Expat Tenants"
 slug: "dehiwala-vs-mount-lavinia-coastal-suburbs-investment"
-metaTitle: "Dehiwala vs Mount Lavinia Apartment Investment Guide 2027 | Panthera Properties"
-metaDescription: "Compare Dehiwala and Mount Lavinia for overseas property investors in 2027—Marine Drive & rail connectivity, ~LKR 35k/sq ft apartment pricing, beachside short-stay yields vs long-let expat demand."
+metaTitle: "Dehiwala vs Mount Lavinia Property Investment Guide"
+metaDescription: "Compare Dehiwala and Mount Lavinia property prices, apartments, coastal rental opportunities and tenant demand to understand which suburb suits your investment goals.."
 excerpt: "Sharing one coastal municipality just south of Colombo 06, Dehiwala and Mount Lavinia offer sea views at half the price per square foot of Colombo 03—yet attract very different tenants and short-stay economics."
 primaryKeyword: "mount lavinia dehiwala apartment investment"
 secondaryKeywords:
