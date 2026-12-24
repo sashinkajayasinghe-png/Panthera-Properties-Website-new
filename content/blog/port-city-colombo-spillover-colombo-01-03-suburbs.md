@@ -1,8 +1,8 @@
 ---
 title: "Port City Colombo Spillover: Which Nearby Colombo 01–03 & Suburban Pockets Benefit Most?"
 slug: "port-city-colombo-spillover-colombo-01-03-suburbs"
-metaTitle: "Port City Colombo Real Estate Investment Spillover (2027 Guide) | Panthera Properties"
-metaDescription: "Explore how Port City Colombo's 77 approved BSIs, 10,000+ projected jobs, and the Port Access Elevated Highway are driving executive housing and Grade-A office demand across Colombo 01–03 and Rajagiriya."
+metaTitle: "Port City Colombo Property Investment: Best Nearby Areas"
+metaDescription: "Discover how Port City Colombo could influence property investment opportunities in Colombo 01, 02 and 03, including nearby residential and commercial locations."
 excerpt: "As Port City Colombo transitions from land reclamation into active commercial operations and vertical development, smart overseas capital is also positioning in the immediate spillover corridors—Colombo 01–03 and inner suburbs like Rajagiriya."
 primaryKeyword: "port city colombo real estate investment"
 secondaryKeywords:
