@@ -1,8 +1,8 @@
 ---
 title: "Off-Plan vs Ready-to-Move Apartments in Colombo: Risk-Adjusted Returns for 2027"
 slug: "off-plan-vs-ready-to-move-apartments-colombo-2027"
-metaTitle: "Off-Plan vs Ready-to-Move Apartments in Colombo (2027 Investor Guide) | Panthera Properties"
-metaDescription: "Compare off-plan developer launches against ready-to-move resale apartments in Colombo for 2027—18% VAT impact, staged payment plans, immediate rental cash flow, and CMA deed risk."
+metaTitle: "Off-Plan vs Ready Apartments in Colombo: 2027 Guide"
+metaDescription: "Should you buy an off-plan or completed apartment in Colombo? Compare developer payment plans, taxes, construction risks, rental income and ownership considerations."
 excerpt: "Staged developer payment plans look appealing on paper, yet once you factor in Sri Lanka's 18% VAT, construction-cost delays, and three years of foregone rental income, ready-to-move resale apartments frequently deliver superior risk-adjusted returns."
 primaryKeyword: "off plan vs ready apartments colombo"
 secondaryKeywords:
