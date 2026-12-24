@@ -1,8 +1,8 @@
 ---
 title: "Battaramulla & Pelawatte: Why Diplomatic & Administrative Demand Anchors Suburban Values"
 slug: "battaramulla-pelawatte-suburban-property-investment-guide"
-metaTitle: "Battaramulla & Pelawatte Property Investment Guide 2027: Villas, Land & Diplomatic Rentals | Panthera Properties"
-metaDescription: "Discover why Battaramulla and Pelawatte anchor Greater Colombo's suburban luxury villa and land market—2027 per-perch prices, diplomatic rental demand, international schools, and ownership rules."
+metaTitle: "Battaramulla Property Investment Guide 2027 | Panthera Properties"
+metaDescription: "Explore Battaramulla and Pelawatte property prices, residential land values, luxury villas and rental opportunities in Colombo's administrative suburbs."
 excerpt: "Adjacent to Sri Lanka's Parliament and national ministries, Battaramulla and Pelawatte combine green lakeside serenity, international schooling, and diplomatic rental demand—offering larger villa plots at half the land cost of inner Colombo."
 primaryKeyword: "battaramulla property investment sri lanka"
 secondaryKeywords:
