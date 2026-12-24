@@ -1,8 +1,8 @@
 ---
 title: "Dual Citizens Investing in Colombo Land: How to Evaluate Perch Value, Access Roads & Zoning"
 slug: "dual-citizens-investing-colombo-land-perch-value-zoning"
-metaTitle: "Buying Land in Colombo Suburbs as a Dual Citizen (2027 Guide) | Panthera Properties"
-metaDescription: "A 2027 guide for Sri Lankan dual citizens buying freehold residential land in Colombo 05, 07, Nawala, Battaramulla, and Nugegoda—per-perch benchmarks, UDA road-width & FAR zoning rules."
+metaTitle: "Buying Land in Colombo as a Dual Citizen: 2027 Guide"
+metaDescription: "A guide to buying residential land in Colombo as a Sri Lankan dual citizen, covering per-perch prices, road access, UDA zoning and land valuation."
 excerpt: "Sri Lankan dual citizens hold a decisive legal advantage over foreign nationals: full statutory exemption to buy freehold land. Here is how to evaluate per-perch value, access roads, and UDA zoning across Colombo and its suburbs before buying."
 primaryKeyword: "buying land in colombo suburbs dual citizen"
 secondaryKeywords:
