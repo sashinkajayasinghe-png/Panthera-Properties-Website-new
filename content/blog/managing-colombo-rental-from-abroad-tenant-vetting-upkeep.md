@@ -1,8 +1,8 @@
 ---
 title: "Managing Your Colombo Rental From London, Sydney or Dubai: Tenant Vetting & Upkeep"
 slug: "managing-colombo-rental-from-abroad-tenant-vetting-upkeep"
-metaTitle: "Property Management in Colombo for Overseas Owners (2027 Guide) | Panthera Properties"
-metaDescription: "Remove the biggest fears of owning a Colombo rental from abroad—corporate tenant vetting, notarially attested leases under Act No. 11 of 2023, inspection schedules, and management fees."
+metaTitle: "Managing a Rental Property in Colombo From Abroad"
+metaDescription: "Learn how overseas property owners can manage Colombo rentals through tenant screening, lease documentation, property inspections and maintenance planning."
 excerpt: "The number-one fear holding back overseas buyers is not finding a Colombo property—it is worrying about tenant default and tropical upkeep from 8,000 kilometres away. Here is the practical playbook for stress-free remote ownership."
 primaryKeyword: "property management colombo overseas owners"
 secondaryKeywords:
