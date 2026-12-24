@@ -1,8 +1,8 @@
 ---
 title: "The Overseas Buyer's Due Diligence Checklist: Title Deeds, COC, Street Lines & Management Corps"
 slug: "overseas-buyers-due-diligence-checklist-sri-lanka"
-metaTitle: "Property Due Diligence Checklist Sri Lanka (2027 Overseas Buyer Guide) | Panthera Properties"
-metaDescription: "The complete 2027 Sri Lanka property due diligence checklist for overseas buyers—30-year Land Registry title pedigree, COC, Street Line & Non-Vesting Certificates, CMA registration, and sinking-fund audits."
+metaTitle: "Sri Lanka Property Due Diligence Checklist for Overseas Buyers"
+metaDescription: "Buying property in Sri Lanka from abroad? Learn how to verify title deeds, land registry records, COC certificates, street lines and condominium documents before purchasing."
 excerpt: "Because Sri Lanka primarily operates a deed-registration system rather than state-guaranteed title, thorough pre-purchase due diligence is non-negotiable. Here is the exact legal and technical checklist to run before paying a deposit in Colombo."
 primaryKeyword: "property due diligence checklist sri lanka"
 secondaryKeywords:
