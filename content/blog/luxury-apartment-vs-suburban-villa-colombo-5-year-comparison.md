@@ -1,8 +1,8 @@
 ---
 title: "Luxury Apartment vs Suburban Villa in Colombo: A 5-Year Net Yield & Maintenance Comparison"
 slug: "luxury-apartment-vs-suburban-villa-colombo-5-year-comparison"
-metaTitle: "Colombo Condo vs House Investment: 5-Year Net Yield & Maintenance Comparison | Panthera Properties"
-metaDescription: "Compare a LKR 100M luxury Colombo apartment against a suburban villa in Nawala or Battaramulla over five years—management fees, sinking funds, rental cash flow, and freehold land appreciation."
+metaTitle: "Colombo Apartment vs Villa Investment: 5-Year Comparison"
+metaDescription: "Compare luxury apartments in Colombo with suburban villas over five years, including rental income, maintenance costs, management fees and land appreciation."
 excerpt: "Should an overseas investor buy a lock-and-leave luxury apartment in Colombo or a freehold suburban villa in Nawala or Battaramulla? Here is the 5-year net yield, maintenance, and land-appreciation trade-off."
 primaryKeyword: "colombo condo vs house investment"
 secondaryKeywords:
