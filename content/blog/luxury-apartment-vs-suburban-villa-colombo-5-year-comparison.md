@@ -70,7 +70,7 @@ While standalone villas typically produce a lower annual percentage rental yield
 - **No building-age obsolescence:** A 20-year-old apartment competes directly against sleeker new towers with lower maintenance costs. A 20-year-old villa on a prime 15-perch plot in Nawala or Pelawatte retains—and grows—its underlying land value regardless of interior fashion, and can be renovated or extended without committee approval.
 - **The hidden villa risk:** Standalone tropical homes require proactive upkeep—monsoon roof checks, exterior repainting every few years, garden care, and reliable local supervision between tenancies.
 
-> **Deciding between vertical living and private ground?** [Message Panthera Properties on WhatsApp (+94 77 887 9643)](https://www.pantheraproperties.vip/) to request a tailored **5-Year Yield & Comparable Sales Sheet** comparing your preferred Colombo apartment tower against a suburban villa in Nawala or Battaramulla.
+> **Deciding between vertical living and private ground?** [Message Panthera Properties on WhatsApp (+94 77 887 9643)](https://wa.me/94778879643) to request a tailored **5-Year Yield & Comparable Sales Sheet** comparing your preferred Colombo apartment tower against a suburban villa in Nawala or Battaramulla.
 
 ## 3. Tax & Exit Mechanics Over Five Years
 
@@ -95,7 +95,7 @@ Yes—specifically at the **executive and diplomatic tier** (modern 4- to 6-bedr
 Every investor's balance between annual income, family use, and long-term land wealth is different. At [Panthera Properties](https://www.pantheraproperties.vip/), we help overseas buyers compare real achieved rents, monthly Management Corporation charges, and quiet suburban villa mandates—such as **Seedevi Nawala**—before committing capital.
 
 - **Request a custom 5-Year Yield Comparison on WhatsApp:** `+94 77 887 9643`
-- **Explore Luxury Apartments & Houses & Villas:** [pantheraproperties.vip](https://www.pantheraproperties.vip/)
-- **Book a private consultation:** Visit [pantheraproperties.vip](https://www.pantheraproperties.vip/) and share your preferred budget band (LKR 50M to LKR 1B+) and holding horizon.
+- **Explore Luxury Apartments & Houses & Villas:** [luxury apartments](https://www.pantheraproperties.vip/collections/luxury-apartments) and [houses and villas](https://www.pantheraproperties.vip/collections/houses-villas)
+- **Book a private consultation:** Visit our [private consultation page](https://www.pantheraproperties.vip/contact) and share your preferred budget band (LKR 50M to LKR 1B+) and holding horizon.
 
 *Editorial note: The 5-year figures above are illustrative modelling examples based on publicly available late-2026 Colombo rental, maintenance, and land valuation benchmarks and do not represent guaranteed returns. Always review a condominium's audited Management Corporation accounts and consult a Sri Lankan tax advisor and conveyancing notary prior to purchase.*

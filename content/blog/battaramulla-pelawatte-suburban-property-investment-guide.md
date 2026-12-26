@@ -65,7 +65,7 @@ Not every street in Battaramulla trades at the same tier. Understanding the micr
 3. **Thalangama Lake Road & Wickramasinghepura:** Coveted by architectural buyers looking for tranquil water or wetland views, spacious plots, and Bawa-inspired tropical modernism within easy reach of Pelawatte junction ([LankaPropertyWeb Battaramulla](https://www.lankapropertyweb.com/forsale-Western_Battaramulla-all.html)).
 4. **Koswatta & Robert Gunawardena Mawatha:** More accessible land and modern apartment pockets offering rapid access toward Malabe and the Outer Circular Highway (E02) entrance at Athurugiriya—ideal for buyers balancing suburban space with highway connectivity ([Findit.lk Battaramulla](https://apps.findit.lk/areas/battaramulla); [ikman.lk Battaramulla](https://ikman.lk/en/ads/battaramulla/land-for-sale)).
 
-> **Searching for a private villa or spacious plot in Battaramulla or Pelawatte?** [Message Panthera Properties on WhatsApp (+94 77 887 9643)](https://www.pantheraproperties.vip/) to request our curated **Houses & Villas** shortlist across Battaramulla, Pelawatte, and [Nawala](/neighborhoods/nawala).
+> **Searching for a private villa or spacious plot in Battaramulla or Pelawatte?** [Message Panthera Properties on WhatsApp (+94 77 887 9643)](https://wa.me/94778879643) to request our curated **Houses & Villas** shortlist across Battaramulla, Pelawatte, and [Nawala](/neighborhoods/nawala).
 
 ## Connectivity & Practical Trade-Offs to Weigh
 
@@ -89,8 +89,8 @@ Because parts of Battaramulla border the Diyawanna and Thalangama wetland zones,
 
 Whether you are a dual citizen commissioning a tropical-modern residence in Pelawatte, an overseas family relocating near international schools, or a foreign investor evaluating condominiums along the Parliament corridor, [Panthera Properties](https://www.pantheraproperties.vip/) provides discreet, street-level representation from brief to handover.
 
-- **Explore our Houses & Villas and Lands collections:** [pantheraproperties.vip](https://www.pantheraproperties.vip/)
+- **Explore our Houses & Villas and Lands collections:** [houses and villas](https://www.pantheraproperties.vip/collections/houses-villas) and [land](https://www.pantheraproperties.vip/collections/land)
 - **Direct WhatsApp consultation:** `+94 77 887 9643`
-- **Schedule a private consultation or live video viewing:** Visit [pantheraproperties.vip](https://www.pantheraproperties.vip/) and share your preferred neighbourhood, plot size, and budget band (LKR 50M to LKR 1B+).
+- **Schedule a private consultation or live video viewing:** Visit our [private consultation page](https://www.pantheraproperties.vip/contact) and share your preferred neighbourhood, plot size, and budget band (LKR 50M to LKR 1B+).
 
 *Editorial note: Indicative Battaramulla and Pelawatte land, villa, apartment, and rental figures reflect publicly available Sri Lankan property listings as of late 2026 and are provided for general guidance rather than formal valuation. Always confirm zoning, drainage clearances, and title deeds with a qualified Sri Lankan conveyancing notary and licensed surveyor prior to purchase.*

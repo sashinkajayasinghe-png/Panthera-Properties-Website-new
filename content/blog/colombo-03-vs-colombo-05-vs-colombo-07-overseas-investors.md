@@ -64,7 +64,7 @@ If Colombo 03 sells the ocean horizon, Colombo 05 sells everyday liveability and
 - **Rental dynamics:** Integrated amenities—landscaped podium gardens, clubhouses, pools, retail convenience, and proximity to the Narahenpita hospital cluster and leading schools—draw multi-year family and corporate leases. Furnished two-bedroom units at Havelock City list around **LKR 400,000 per month**, with three-bedroom residences reaching **LKR 550,000 per month** ([LankaPropertyWeb](https://www.lankapropertyweb.com/)).
 - **The trade-off:** Because large developments hold deeper inventory, your unit competes directly against similar layouts in the same complex. Superior interior presentation, higher floors, and unobstructed views are what separate fast-letting apartments from those that sit vacant.
 
-> **Weighing your first Colombo residence?** Tell us whether you are prioritising hands-off rental income or long-term capital preservation—[message Panthera Properties on WhatsApp (+94 77 887 9643)](https://www.pantheraproperties.vip/) for a discreet shortlist across Colombo 03, 05, and 07.
+> **Weighing your first Colombo residence?** Tell us whether you are prioritising hands-off rental income or long-term capital preservation—[message Panthera Properties on WhatsApp (+94 77 887 9643)](https://wa.me/94778879643) for a discreet shortlist across Colombo 03, 05, and 07.
 
 ## 3. Colombo 07 (Cinnamon Gardens): Generational Capital Preservation
 
@@ -76,7 +76,7 @@ Cinnamon Gardens is Sri Lanka's undisputed legacy address. Centred around Indepe
 
 ## How to Choose Your First Ward by Budget and Objective
 
-Before committing capital, align your ward selection with your ownership eligibility (see our [2027 Guide to Foreign Ownership, Condos, Land \& Dual Citizens](/blog/can-foreigners-buy-property-in-sri-lanka-2027-guide)) and your target budget tier on [pantheraproperties.vip](https://www.pantheraproperties.vip/):
+Before committing capital, align your ward selection with your ownership eligibility (see our [2027 Guide to Foreign Ownership, Condos, Land \& Dual Citizens](/blog/can-foreigners-buy-property-in-sri-lanka-2027-guide)) and your target budget tier in our [current listings](https://www.pantheraproperties.vip/properties):
 
 1. **LKR 75M – 120M (Liquidity & Steady Long-Let Demand):** Prioritise a well-positioned two-bedroom residence in **Colombo 05** or a modern high-floor two-bedroom unit in **Colombo 03**. If you want larger floor plates or a private courtyard villa (for dual citizens), also compare inner suburbs ten minutes east—particularly **Rajagiriya and Nawala**, where indicative gross long-let yields sit around **5% to 6%** ([Home Lands Investor Map](https://homelandsmelbourne.com.au/locations-property/)).
 2. **LKR 120M – 250M (Executive Rental Income & Capital Growth):** A three-bedroom sea-view apartment in **Colombo 03** or an entry-tier new luxury residence in **Colombo 07** balances corporate tenant desirability with strong resale demand from affluent local families and returning diaspora buyers.
@@ -97,8 +97,8 @@ Historically, Colombo 07's fixed institutional anchors—schools, parks, and emb
 
 Every building in Colombo 03, 05, and 07 has its own management culture, service-charge structure, and tenant profile. At [Panthera Properties](https://www.pantheraproperties.vip/), we help overseas buyers look past surface finishes to compare real comparable sales, management standards, and long-term resale liquidity.
 
-- **Explore Luxury Apartments & Neighbourhoods:** [pantheraproperties.vip](https://www.pantheraproperties.vip/)
+- **Explore Luxury Apartments & Neighbourhoods:** [luxury apartments](https://www.pantheraproperties.vip/collections/luxury-apartments) and [neighbourhood guides](https://www.pantheraproperties.vip/neighborhoods)
 - **Direct WhatsApp consultation:** `+94 77 887 9643`
-- **Schedule a private consultation:** Visit [pantheraproperties.vip](https://www.pantheraproperties.vip/) and share your preferred ward, bedroom count, and budget band (LKR 50M to LKR 1B+) for a tailored shortlist.
+- **Schedule a private consultation:** Visit our [private consultation page](https://www.pantheraproperties.vip/contact) and share your preferred ward, bedroom count, and budget band (LKR 50M to LKR 1B+) for a tailored shortlist.
 
 *Editorial note: Indicative apartment prices and rental ranges reflect publicly available Colombo market benchmarks as of late 2026 and are provided for general guidance rather than formal valuation. Always verify current building service charges, Certificate of Conformity (COC) status, and comparable transactions prior to purchase.*

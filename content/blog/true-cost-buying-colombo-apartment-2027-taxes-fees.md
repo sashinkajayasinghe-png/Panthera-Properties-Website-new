@@ -75,7 +75,7 @@ Unlike stamp duty, legal and notarial conveyancing fees in Sri Lanka are **not f
 - **Typical legal fee range:** Market practice is generally **1% to 2%** of the deed value, though reputable Colombo law firms often agree to a capped or tiered fee on transactions above LKR 100 million. Always request a written engagement quote clarifying whether the 30-year title search, Certificate of Conformity (COC) checks, and deed drafting are all included.
 - **Registrar General's Department (RGD) fees:** Government registration fees at the Colombo Land Registry are modest—typically **LKR 1,000** for deed registration plus nominal charges for pre-registration searches, condominium document extracts (LKR 500 per extract), and certified deed copies (LKR 600–1,000 each) ([Registrar General's Department](https://www.rgd.gov.lk/web/index.php/en/services/document-land-registration/notary/charges); [induwara.lk](https://induwara.lk/tools/sri-lanka-land-registration-fee-calculator)).
 
-> **Comparing a new launch against a ready resale apartment?** [Message Panthera Properties on WhatsApp (+94 77 887 9643)](https://www.pantheraproperties.vip/) to request a transparent **Net Acquisition Cost Sheet** tailored to your target Colombo building and budget tier.
+> **Comparing a new launch against a ready resale apartment?** [Message Panthera Properties on WhatsApp (+94 77 887 9643)](https://wa.me/94778879643) to request a transparent **Net Acquisition Cost Sheet** tailored to your target Colombo building and budget tier.
 
 ## 4. Exit Tax: Sri Lanka's 15% Capital Gains Tax (CGT)
 
@@ -110,7 +110,7 @@ Confirm exact debit mechanics with your Sri Lankan bank and notary during onboar
 Transparent numbers protect your return before you ever sign a Sales and Purchase Agreement. At [Panthera Properties](https://www.pantheraproperties.vip/), we walk overseas clients through realistic entry costs, secondary resale vs new-build trade-offs, and building management records across Colombo 1–15 and the suburbs.
 
 - **Request a Net Acquisition Cost Sheet on WhatsApp:** `+94 77 887 9643`
-- **Explore Luxury Apartments & Collections:** [pantheraproperties.vip](https://www.pantheraproperties.vip/)
-- **Book a private consultation:** Visit [pantheraproperties.vip](https://www.pantheraproperties.vip/) and share your target budget band (LKR 50M to LKR 1B+) and preferred neighbourhoods.
+- **Explore Luxury Apartments & Collections:** [luxury apartments](https://www.pantheraproperties.vip/collections/luxury-apartments) and [all properties](https://www.pantheraproperties.vip/properties)
+- **Book a private consultation:** Visit our [private consultation page](https://www.pantheraproperties.vip/contact) and share your target budget band (LKR 50M to LKR 1B+) and preferred neighbourhoods.
 
 *Editorial note: This guide is provided for general informational purposes based on publicly available Sri Lankan tax statutes, Western Province stamp duty schedules, and Registrar General's Department fee tables as of late 2026. Tax rates, VAT/SSCL applicability, and provincial assessments are subject to legislative change; always verify your exact transaction tax liability with a qualified Sri Lankan tax advisor or conveyancing notary prior to executing a purchase agreement.*

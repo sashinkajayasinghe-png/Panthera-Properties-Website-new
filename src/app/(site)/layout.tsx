@@ -1,6 +1,7 @@
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
-import { CookieNotice, Cursor, WhatsAppFab } from "@/components/layout/Chrome";
+import { Cursor, WhatsAppFab } from "@/components/layout/Chrome";
+import { CookieConsent } from "@/components/layout/CookieConsent";
 import { SmoothScroll } from "@/components/motion/SmoothScroll";
 import { AssistantWidget } from "@/components/assistant/AssistantWidget";
 import { JsonLd, organizationJsonLd } from "@/lib/seo";
@@ -22,7 +23,7 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
       <Footer email={content.email} address={content.address} />
       <WhatsAppFab />
       <AssistantWidget />
-      <CookieNotice />
+      <CookieConsent />
       <Cursor />
     </>
   );

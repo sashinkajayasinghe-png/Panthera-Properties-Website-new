@@ -52,34 +52,6 @@ export function Cursor() {
   );
 }
 
-/** Notice for essential-only storage. The site sets no analytics or advertising cookies. */
-export function CookieNotice() {
-  const [show, setShow] = useState(false);
-  useEffect(() => {
-    try {
-      if (!localStorage.getItem("pp:cookie-notice")) setShow(true);
-    } catch {}
-  }, []);
-  const dismiss = () => {
-    try {
-      localStorage.setItem("pp:cookie-notice", "1");
-    } catch {}
-    setShow(false);
-  };
-  if (!show) return null;
-  return (
-    <div role="region" aria-label="Cookie notice" className="fixed inset-x-4 bottom-4 z-[70] max-w-md border border-line bg-charcoal/95 p-5 text-sm backdrop-blur md:left-6 md:right-auto">
-      <p className="text-mist">
-        We use only essential browser storage — to remember your preferences. No advertising or analytics cookies.{" "}
-        <Link href="/privacy#cookies" className="text-ivory underline underline-offset-4">Read our cookie policy</Link>
-      </p>
-      <button type="button" onClick={dismiss} className="btn mt-4 min-h-0 px-5 py-2.5">
-        Understood
-      </button>
-    </div>
-  );
-}
-
 export function WhatsAppFab() {
   return (
     <a

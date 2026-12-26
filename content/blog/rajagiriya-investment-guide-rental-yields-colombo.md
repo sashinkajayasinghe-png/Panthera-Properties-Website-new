@@ -73,7 +73,7 @@ Unlike suburbs with only one or two scattered blocks, Rajagiriya offers a mature
 - **Sky Gardens & Fairway Sky Gardens:** Spacious family-oriented configurations (including four-bedroom and penthouse layouts) appealing to long-stay corporate households.
 - **The Highness Residencies:** Positioned at the ultra-luxury ceiling of Rajagiriya's market (listings around **LKR 220 million**) ([GC Property](https://www.gcproperty.lk/news/category/Property-Investment/apartments-to-buy-in-rajagiriya)).
 
-> **Comparing Rajagiriya towers from abroad?** Service charges, management standards, and actual achieved rents vary widely from building to building. [Message Panthera Properties on WhatsApp (+94 77 887 9643)](https://www.pantheraproperties.vip/) to request our **Rajagiriya Neighbourhood & Building Brief**.
+> **Comparing Rajagiriya towers from abroad?** Service charges, management standards, and actual achieved rents vary widely from building to building. [Message Panthera Properties on WhatsApp (+94 77 887 9643)](https://wa.me/94778879643) to request our **Rajagiriya Neighbourhood & Building Brief**.
 
 ## Gross Yield vs Net Yield: Running Realistic Numbers
 
@@ -99,7 +99,7 @@ Well-furnished **two- and three-bedroom apartments** in established full-amenity
 Choosing the right tower and floor orientation in Rajagiriya makes the difference between a smooth 6% yield and a high-maintenance unit. At [Panthera Properties](https://www.pantheraproperties.vip/), we help overseas buyers compare real achieved rents, management-corporation records, and secondary-market resale liquidity across Rajagiriya, [Nawala](/neighborhoods/nawala), and Colombo 1–15.
 
 - **Request the Rajagiriya Neighbourhood Brief on WhatsApp:** `+94 77 887 9643`
-- **Explore Luxury Apartments & Colombo Suburbs:** [pantheraproperties.vip](https://www.pantheraproperties.vip/)
-- **Schedule a private consultation:** Visit [pantheraproperties.vip](https://www.pantheraproperties.vip/) and share your target budget band (LKR 50M to LKR 1B+) and yield objectives.
+- **Explore Luxury Apartments & Colombo Suburbs:** [luxury apartments](https://www.pantheraproperties.vip/collections/luxury-apartments) and [neighbourhood guides](https://www.pantheraproperties.vip/neighborhoods)
+- **Schedule a private consultation:** Visit our [private consultation page](https://www.pantheraproperties.vip/contact) and share your target budget band (LKR 50M to LKR 1B+) and yield objectives.
 
 *Editorial note: Indicative Rajagiriya apartment prices, land values, and gross rental yield estimates are drawn from publicly available late-2026 Sri Lankan market benchmarks and are provided for general guidance rather than guaranteed investment returns. Always verify building Certificate of Conformity (COC) status, management fees, and legal title with a qualified Sri Lankan conveyancing notary prior to purchase.*

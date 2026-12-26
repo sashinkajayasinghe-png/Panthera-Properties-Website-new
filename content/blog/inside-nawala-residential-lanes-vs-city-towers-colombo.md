@@ -66,11 +66,11 @@ Luxury condominiums in central Colombo carry ongoing monthly management fees and
 ### 3. Stronger Liveability for Multi-Generational Stays
 Overseas families returning to Colombo for summer holidays, retirement planning, or semi-permanent relocation frequently outgrow two-bedroom city apartments within two years. Four-bedroom residences with natural cross-ventilation, dedicated home-office space, and quiet street access deliver far stronger long-term utility—and hold appeal for senior expatriate or diplomatic family tenants when leased out.
 
-> **Looking for private ground in Nawala?** [Message Panthera Properties on WhatsApp (+94 77 887 9643)](https://www.pantheraproperties.vip/) to request full specifications, floor plans, or a private viewing of our curated Nawala residences.
+> **Looking for private ground in Nawala?** [Message Panthera Properties on WhatsApp (+94 77 887 9643)](https://wa.me/94778879643) to request full specifications, floor plans, or a private viewing of our curated Nawala residences.
 
 ## Benchmark Residence Spotlight: Seedevi Nawala
 
-To understand what modern residential living in Nawala looks like in practice, look at **[Seedevi Nawala](https://www.pantheraproperties.vip/)**—currently featured in Panthera Properties' Houses & Villas collection:
+To understand what modern residential living in Nawala looks like in practice, look at **[Seedevi Nawala](https://www.pantheraproperties.vip/properties/nawala-waterfront-villa)**—currently featured in Panthera Properties' Houses & Villas collection:
 
 - **Configuration:** 4 Bedrooms, 4 Bathrooms across **2,500 sq ft** of thoughtfully proportioned living space.
 - **Positioning:** Designed for buyers who want the calm of a private Nawala residential lane paired with effortless connectivity to Colombo 05, Colombo 07, and Kotte.
@@ -100,8 +100,8 @@ Yes. For overseas buyers in the UK, Australia, UAE, Europe, or North America, we
 
 Whether you are a dual citizen looking for a turnkey four-bedroom villa such as **Seedevi Nawala**, an investor comparing inner-suburban land plots, or a foreign buyer seeking a boutique condominium near Colombo 05 and 07, [Panthera Properties](https://www.pantheraproperties.vip/) offers discreet, street-level advice from shortlist to handover.
 
-- **View Seedevi Nawala & our Houses & Villas collection:** [pantheraproperties.vip](https://www.pantheraproperties.vip/)
+- **View Seedevi Nawala & our Houses & Villas collection:** [houses and villas](https://www.pantheraproperties.vip/collections/houses-villas)
 - **Direct WhatsApp consultation:** `+94 77 887 9643`
-- **Schedule a private consultation or viewing:** Visit [pantheraproperties.vip](https://www.pantheraproperties.vip/) and share your preferred budget band (LKR 50M to LKR 1B+) and timeline.
+- **Schedule a private consultation or viewing:** Visit our [private consultation page](https://www.pantheraproperties.vip/contact) and share your preferred budget band (LKR 50M to LKR 1B+) and timeline.
 
 *Editorial note: Indicative Nawala land, house, and apartment prices reflect publicly available market listings as of late 2026 and are intended as general market context rather than formal valuation. Always verify title deeds, local authority approvals, and ownership eligibility with a qualified Sri Lankan conveyancing notary prior to purchase.*

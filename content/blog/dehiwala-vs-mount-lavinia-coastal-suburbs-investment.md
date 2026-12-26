@@ -75,7 +75,7 @@ Many overseas buyers purchase in Dehiwala or Mount Lavinia expecting effortless 
 - **Gross vs net yield gap:** Coastal Sri Lankan short-stay portfolios note that while beachfront holiday rentals can advertise **8% to 10% gross yields** during strong occupancy stretches, deducting **platform fees, linen and turnaround cleaning, higher air-conditioning electricity bills, local co-host management fees (typically 15%–20%), and monsoon shoulder-season vacancies** usually brings **true net yields closer to 5% to 7%** ([Home Lands Investor Map](https://homelandsmelbourne.com.au/locations-property/)).
 - **Building by-law verification (critical):** Not every condominium Management Corporation in Dehiwala or Mount Lavinia permits daily short-term holiday rentals. Always inspect the building's registered **by-laws** in writing before purchasing an apartment intended for Airbnb or Booking.com.
 
-> **Looking for a sea-view apartment or coastal residence south of Colombo?** [Message Panthera Properties on WhatsApp (+94 77 887 9643)](https://www.pantheraproperties.vip/) to request our curated **Dehiwala & Mount Lavinia Coastal Shortlist**—including verified building short-stay permissions and comparable rents.
+> **Looking for a sea-view apartment or coastal residence south of Colombo?** [Message Panthera Properties on WhatsApp (+94 77 887 9643)](https://wa.me/94778879643) to request our curated **Dehiwala & Mount Lavinia Coastal Shortlist**—including verified building short-stay permissions and comparable rents.
 
 ## Coastal Due Diligence: Three Factors Inland Suburbs Don't Face
 
@@ -101,7 +101,7 @@ If you live abroad and want hands-off predictability, a **12-month furnished exp
 At [Panthera Properties](https://www.pantheraproperties.vip/), we help overseas buyers separate genuinely well-managed coastal towers from high-maintenance oceanfront blocks—comparing real achieved rents, by-laws, and resale liquidity across Dehiwala, Mount Lavinia, and Colombo 1–15.
 
 - **Request our Dehiwala & Mount Lavinia Coastal Shortlist on WhatsApp:** `+94 77 887 9643`
-- **Explore Luxury Apartments & Colombo Suburbs:** [pantheraproperties.vip](https://www.pantheraproperties.vip/)
-- **Book a private consultation:** Visit [pantheraproperties.vip](https://www.pantheraproperties.vip/) and share your preferred budget band (LKR 50M to LKR 1B+) and rental strategy.
+- **Explore Luxury Apartments & Colombo Suburbs:** [luxury apartments](https://www.pantheraproperties.vip/collections/luxury-apartments) and [neighbourhood guides](https://www.pantheraproperties.vip/neighborhoods)
+- **Book a private consultation:** Visit our [private consultation page](https://www.pantheraproperties.vip/contact) and share your preferred budget band (LKR 50M to LKR 1B+) and rental strategy.
 
 *Editorial note: Indicative Dehiwala and Mount Lavinia apartment, land, house, and rental figures reflect publicly available Sri Lankan market listings and platform benchmarks as of late 2026 and are provided for general guidance rather than guaranteed yields. Always verify building by-laws, Certificate of Conformity (COC) status, and legal title with a qualified Sri Lankan conveyancing notary prior to purchase.*

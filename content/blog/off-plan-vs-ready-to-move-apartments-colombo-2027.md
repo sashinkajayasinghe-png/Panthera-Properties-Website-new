@@ -68,7 +68,7 @@ Sri Lanka's Construction Purchasing Managers' Index stood at **57.8 in September
 2. **Value-engineering of finishes:** Under cost pressure, weaker developers sometimes downgrade bathroom fittings, glazing, or common-area materials relative to the showroom mock-up.
 3. **CMA Condominium Certificate & deed delays:** Under Sri Lanka's Apartment Ownership Law, a developer **cannot legally register the condominium plan or issue individual unit deeds** until the **Condominium Management Authority (CMA)** grants its Condominium Certificate and the local authority issues the **Certificate of Conformity (COC)** ([Condominium Management Authority](https://www.condominium.lk/before-buying-condo)). Always check a developer's past track record of timely deed issuance across completed towers before signing an off-plan SPA (see our [Due Diligence Checklist](/blog/overseas-buyers-due-diligence-checklist-sri-lanka)).
 
-> **Prefer verified deeds and immediate rental income?** [Message Panthera Properties on WhatsApp (+94 77 887 9643)](https://www.pantheraproperties.vip/) to request our **Ready-to-Move Colombo & Suburbs Shortlist**—filtered strictly for completed towers with clean COC, CMA registration, and strong corporate rental demand.
+> **Prefer verified deeds and immediate rental income?** [Message Panthera Properties on WhatsApp (+94 77 887 9643)](https://wa.me/94778879643) to request our **Ready-to-Move Colombo & Suburbs Shortlist**—filtered strictly for completed towers with clean COC, CMA registration, and strong corporate rental demand.
 
 ## 3. When Buying Off-Plan *Does* Make Strategic Sense
 
@@ -104,7 +104,7 @@ Residence visa applications require verifiable qualifying investment and banking
 Whether you want immediate corporate rental yield from a completed resale tower in Colombo 02–07 or Rajagiriya, or want an objective second opinion on a new developer launch, [Panthera Properties](https://www.pantheraproperties.vip/) advises overseas buyers strictly on net risk-adjusted numbers.
 
 - **Request our Ready-to-Move Shortlist on WhatsApp:** `+94 77 887 9643`
-- **Explore Luxury Apartments & Collections:** [pantheraproperties.vip](https://www.pantheraproperties.vip/)
-- **Schedule a private consultation:** Visit [pantheraproperties.vip](https://www.pantheraproperties.vip/) and share your target budget band (LKR 50M to LKR 1B+) and timeline.
+- **Explore Luxury Apartments & Collections:** [luxury apartments](https://www.pantheraproperties.vip/collections/luxury-apartments) and [all properties](https://www.pantheraproperties.vip/properties)
+- **Schedule a private consultation:** Visit our [private consultation page](https://www.pantheraproperties.vip/contact) and share your target budget band (LKR 50M to LKR 1B+) and timeline.
 
 *Editorial note: Market absorption statistics, tax rates, and illustrative yield comparisons reflect publicly available Central Bank of Sri Lanka and market data as of late 2026. Always have an independent Sri Lankan attorney-at-law review any developer Sales and Purchase Agreement, CMA registration status, and payment schedule prior to paying a deposit.*

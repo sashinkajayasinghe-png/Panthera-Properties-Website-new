@@ -63,7 +63,7 @@ In Sri Lanka, **1 perch equals 25.2929 square metres (~272.25 sq ft)** ([induwar
 Never judge a plot solely by its headline price per perch—check its **geometry and legal road access** under the [Urban Development Authority (UDA) Planning & Development Regulations 2020](https://www.uda.gov.lk/upload/attach/Planning%20and%20Development%20Regulations.pdf):
 
 - **Statutory buildability thresholds:** Under UDA Regulations (Regulations 18 and 52), standard residential building approvals face strict restrictions if **(a) land extent is less than 150 sq m (~6 perches)**, **(b) access road carriageway width is less than 3.0 metres (~10 feet)**, or **(c) road frontage is less than 6.0 metres (~20 feet)** ([UDA Regulations 2020](https://www.uda.gov.lk/upload/attach/Planning%20and%20Development%20Regulations.pdf); [LankaPropertyWeb](https://www.lankapropertyweb.com/features/things-to-check-before-buying/)).
-- **The investor's practical benchmark (15 to 20 feet):** Although 3.0 metres (~10 feet) is the absolute legal minimum, a narrow 10-foot lane severely limits resale appeal and future mortgage valuation. For prime resale liquidity in [Nawala](/blog/inside-nawala-residential-lanes-vs-city-towers-colombo), [Battaramulla](/blog/battaramulla-pelawatte-suburban-property-investment-guide), or [Nugegoda](/blog/nugegoda-and-kotte-suburban-connectivity-resale-liquidity), target **at least a 15- to 20-foot (4.5 m–6.0 m) wide paved road** with a rectangular plot shape and **35 to 50+ feet of road frontage**.
+- **The investor's practical benchmark (15 to 20 feet):** Although 3.0 metres (~10 feet) is the absolute legal minimum, a narrow 10-foot lane severely limits resale appeal and future mortgage valuation. For prime resale liquidity in [Nawala](/blog/inside-nawala-residential-lanes-vs-city-towers-colombo), [Battaramulla](/blog/battaramulla-pelawatte-suburban-property-investment-guide), or [Nugegoda](https://www.pantheraproperties.vip/neighborhoods/nugegoda), target **at least a 15- to 20-foot (4.5 m–6.0 m) wide paved road** with a rectangular plot shape and **35 to 50+ feet of road frontage**.
 - **Corner plots & dual frontages:** Under UDA rules, plots abutting two roads of at least 6.0 metres width benefit from enhanced permissible floor area and coverage flexibility—commanding a justified premium on resale ([UDA Regulations 2020](https://www.uda.gov.lk/upload/attach/Planning%20and%20Development%20Regulations.pdf); [induwara.lk](https://induwara.lk/tools/sri-lanka-floor-area-ratio-calculator)).
 
 ## 2. Understanding UDA Zoning & Floor Area Ratio (FAR)
@@ -79,7 +79,7 @@ Zoning determines what you—and any future developer or buyer—can legally bui
 
 *Source: [induwara.lk UDA FAR & Plot Coverage Reference (May 2026)](https://induwara.lk/tools/sri-lanka-floor-area-ratio-calculator) and [City of Colombo Development Plan](https://www.colombo.mc.gov.lk/downloads/ccdp-2008.pdf). Always obtain written Preliminary Planning Clearance from the relevant Municipal or Urban Council before locking in a development budget.*
 
-> **Searching for a verified residential or commercial land plot in Colombo or the suburbs?** Browse Panthera's **[Lands](https://www.pantheraproperties.vip/)** collection or message us on WhatsApp (`+94 77 887 9643`) for vetted plots with confirmed road width, frontage, and clear 30-year title.
+> **Searching for a verified residential or commercial land plot in Colombo or the suburbs?** Browse Panthera's **[Lands](https://www.pantheraproperties.vip/collections/land)** collection or message us on WhatsApp (`+94 77 887 9643`) for vetted plots with confirmed road width, frontage, and clear 30-year title.
 
 ## 3. Five Land-Specific Red Flags to Check Before Paying a Deposit
 
@@ -97,7 +97,7 @@ Before executing a Sales and Purchase Agreement on bare land (and alongside our 
 No. Dual citizens pay the exact same Western Province transfer stamp duty as resident Sri Lankan citizens: **3% on the first LKR 100,000** and **4% on the balance** of the assessed market value—plus negotiated legal conveyancing fees (typically 1%–2%) (see our [2027 True Cost \& Tax Guide](/blog/true-cost-buying-colombo-apartment-2027-taxes-fees)).
 
 ### Can I buy Colombo land remotely as a dual citizen without flying in?
-Yes. Provided you execute a property-specific **Special Power of Attorney** before a Sri Lankan Embassy/High Commission (presenting your **Original Dual Citizenship Certificate** and valid passport) plus two witnesses, include the exact land metes, bounds, and prior volume/folio reference, and register it with the Registrar General's Department within **three months**, your appointed representative can complete the purchase in Colombo (see our [Remote Buying \& Power of Attorney Guide](/blog/buy-colombo-property-without-flying-in-power-of-attorney)).
+Yes. Provided you execute a property-specific **Special Power of Attorney** before a Sri Lankan Embassy/High Commission (presenting your **Original Dual Citizenship Certificate** and valid passport) plus two witnesses, include the exact land metes, bounds, and prior volume/folio reference, and register it with the Registrar General's Department within **three months**, your appointed representative can complete the purchase in Colombo.
 
 ### Is bare land or a completed suburban villa a better hold for a dual citizen?
 Bare land incurs almost zero ongoing maintenance and captures pure per-perch appreciation, but generates no rental income while held (and carries Sri Lanka's **15% Capital Gains Tax** on profitable resale). A completed villa—such as **[Seedevi Nawala](/blog/inside-nawala-residential-lanes-vs-city-towers-colombo)**—gives you both underlying freehold land appreciation and immediate family use or rental income (compare both trade-offs in our [5-Year Apartment vs Villa Comparison](/blog/luxury-apartment-vs-suburban-villa-colombo-5-year-comparison)).
@@ -106,8 +106,8 @@ Bare land incurs almost zero ongoing maintenance and captures pure per-perch app
 
 Finding clean, square, wide-road freehold land in Colombo 05, Colombo 07, Nawala, or Battaramulla requires street-level screening—not portal browsing. At [Panthera Properties](https://www.pantheraproperties.vip/), we source discreet residential and commercial land mandates with verified access, elevation, and title pedigree for dual citizens and local families.
 
-- **Explore our Lands collection:** [pantheraproperties.vip](https://www.pantheraproperties.vip/)
+- **Explore our Lands collection:** [land](https://www.pantheraproperties.vip/collections/land)
 - **Direct WhatsApp consultation:** `+94 77 887 9643`
-- **Schedule a private consultation:** Visit [pantheraproperties.vip](https://www.pantheraproperties.vip/) and share your preferred suburb, minimum perch extent, and budget band (LKR 50M to LKR 1B+).
+- **Schedule a private consultation:** Visit our [private consultation page](https://www.pantheraproperties.vip/contact) and share your preferred suburb, minimum perch extent, and budget band (LKR 50M to LKR 1B+).
 
 *Editorial note: Indicative per-perch land values, UDA planning standards, and statutory dual-citizen exemptions reflect publicly available Sri Lankan laws and market listings as of late 2026. Municipal zoning overrides, FAR ceilings, and setback rules vary by exact street; always obtain written Preliminary Planning Clearance from the relevant local authority and a 30-year title report from an independent Sri Lankan conveyancing notary prior to purchase.*

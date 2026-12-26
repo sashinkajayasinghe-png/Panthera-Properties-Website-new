@@ -31,7 +31,7 @@ openGraph:
 
 # What LKR 100M to 250M Buys in Colombo & Suburbs Today (With Real Trade-Offs)
 
-On [pantheraproperties.vip](https://www.pantheraproperties.vip/), **LKR 100 million to LKR 250 million** (approximately **USD 300,000 to USD 750,000** at late-2026 exchange rates near LKR 333 per US dollar ([Global Property Guide](https://www.globalpropertyguide.com/asia/sri-lanka/price-history))) is the single most active consultation band for overseas investors, Sri Lankan dual citizens, and expatriate buyers.
+On [pantheraproperties.vip](https://www.pantheraproperties.vip/properties), **LKR 100 million to LKR 250 million** (approximately **USD 300,000 to USD 750,000** at late-2026 exchange rates near LKR 333 per US dollar ([Global Property Guide](https://www.globalpropertyguide.com/asia/sri-lanka/price-history))) is the single most active consultation band for overseas investors, Sri Lankan dual citizens, and expatriate buyers.
 
 What makes this bracket uniquely interesting in Greater Colombo is the sheer divergence in what the same capital buys depending on postal code and asset class. At **LKR 120 million**, you can acquire a compact luxury two-bedroom apartment in Colombo 02—or a four-bedroom architectural family house with a private garden in Nawala or Pelawatte. Neither choice is universally "better"; each carries clear trade-offs in **rental yield, maintenance effort, ownership eligibility, and long-term land value**.
 

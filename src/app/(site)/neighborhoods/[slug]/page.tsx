@@ -16,107 +16,107 @@ const neighborhoodMetadata: Partial<
   Record<string, { title: Metadata["title"]; description: string }>
 > = {
   "colombo-01": {
-    title: "Colombo 01 (Fort) Property",
+    title: { absolute: "Property for Sale in Colombo 1 (Fort)" },
     description:
       "Explore Fort in Colombo 01, around the city’s historic commercial core and waterfront. Check local property availability with Panthera Properties.",
   },
   "colombo-02": {
-    title: { absolute: "Colombo 02 Property — Slave Island & Union Place" },
+    title: { absolute: "Houses & Apartments for Sale in Colombo 2 (Union Place)" },
     description:
       "Explore property in Colombo 02 around Slave Island and Union Place. Check current availability in this central Colombo neighbourhood.",
   },
   "colombo-03": {
-    title: "Colombo 03 (Kollupitiya) Property",
+    title: { absolute: "Houses & Apartments for Sale in Colombo 3 (Kollupitiya)" },
     description:
       "Explore Kollupitiya in Colombo 03, from the coastal stretch to its central streets. Check local property availability and enquire about your search.",
   },
   "colombo-04": {
-    title: "Colombo 04 (Bambalapitiya) Property",
+    title: { absolute: "Houses & Apartments for Sale in Colombo 4 (Bambalapitiya)" },
     description:
       "Explore Bambalapitiya in Colombo 04, between the coast and Galle Road. See where to check for available property in the area.",
   },
   "colombo-05": {
-    title: { absolute: "Colombo 05 Property — Havelock Town & Narahenpita" },
+    title: { absolute: "Houses & Apartments for Sale in Colombo 5 (Havelock Town)" },
     description:
       "Explore Havelock Town and Narahenpita in Colombo 05. Check current availability if you’re looking for a house or apartment in either area.",
   },
   "colombo-06": {
-    title: { absolute: "Colombo 06 Property — Wellawatte & Pamankada" },
+    title: { absolute: "Houses & Apartments for Sale in Colombo 6 (Wellawatte)" },
     description:
       "Looking for property in Wellawatte or Pamankada? Explore Colombo 06 and check local availability around its coastal and inland streets.",
   },
   "colombo-07": {
-    title: "Colombo 07 (Cinnamon Gardens) Property",
+    title: { absolute: "Houses & Apartments for Sale in Colombo 7 (Cinnamon Gardens)" },
     description:
       "Explore Cinnamon Gardens in Colombo 07. Check current availability if you’re looking for a house or apartment in this leafy central district.",
   },
   "colombo-08": {
-    title: "Colombo 08 (Borella) Property",
+    title: { absolute: "Houses & Apartments for Sale in Colombo 8 (Borella)" },
     description:
       "Explore Borella in Colombo 08, around a major crossroads with access to central Colombo. Check property availability in the neighbourhood.",
   },
   "colombo-09": {
-    title: "Colombo 09 (Dematagoda) Property",
+    title: { absolute: "Houses & Apartments for Sale in Colombo 9 (Dematagoda)" },
     description:
       "Get to know Dematagoda in Colombo 09. Check local property availability if you’re considering this part of eastern Colombo.",
   },
   "colombo-10": {
-    title: "Colombo 10 (Maradana) Property",
+    title: { absolute: "Property for Sale in Colombo 10 (Maradana)" },
     description:
       "Explore property in Maradana, Colombo 10, near its railway hub and established commercial streets. Check what’s currently available in the area.",
   },
   "colombo-11": {
-    title: "Colombo 11 (Pettah) Property",
+    title: { absolute: "Commercial Property for Sale in Colombo 11 (Pettah)" },
     description:
       "Explore Pettah in Colombo 11 and check property availability around its market streets, close to Fort and Colombo’s transport connections.",
   },
   "colombo-12": {
-    title: "Colombo 12 (Hulftsdorp) Property",
+    title: { absolute: "Property for Sale in Colombo 12 (Hulftsdorp)" },
     description:
       "Get to know Hulftsdorp in Colombo 12, around Colombo’s historic court district. Check property availability in the surrounding streets.",
   },
   "colombo-13": {
-    title: "Colombo 13 (Kotahena) Property",
+    title: { absolute: "Houses & Apartments for Sale in Colombo 13 (Kotahena)" },
     description:
       "Explore Kotahena in Colombo 13 and check local property availability in this established neighbourhood north of the city centre.",
   },
   "colombo-14": {
-    title: "Colombo 14 (Grandpass) Property",
+    title: { absolute: "Houses & Apartments for Sale in Colombo 14 (Grandpass)" },
     description:
       "Explore Grandpass in Colombo 14. Check current property availability if you’re looking around the northern approaches to central Colombo.",
   },
   "colombo-15": {
-    title: { absolute: "Colombo 15 Property — Mattakkuliya & Modara" },
+    title: { absolute: "Houses & Apartments for Sale in Colombo 15 (Mattakkuliya)" },
     description:
       "Explore Mattakkuliya and Modara in Colombo 15. Check local property availability from the northern coastline to the residential streets inland.",
   },
   rajagiriya: {
-    title: "Rajagiriya Property",
+    title: { absolute: "Houses & Apartments for Sale in Rajagiriya" },
     description:
       "Explore property in Rajagiriya, between central Colombo and Sri Jayawardenepura Kotte. Check current availability in the suburb.",
   },
   battaramulla: {
-    title: "Buying a Home in Battaramulla",
+    title: { absolute: "Houses & Apartments for Sale in Battaramulla" },
     description:
       "Considering a family home in Battaramulla? Read what to check on a viewing, from the school run and Parliament Road access to usable garden space.",
   },
   nawala: {
-    title: "Nawala Property",
+    title: { absolute: "Houses & Apartments for Sale in Nawala" },
     description:
       "Explore Nawala’s leafy residential roads and canal-side setting. See current property availability or enquire about buying in the suburb.",
   },
   dehiwala: {
-    title: "Dehiwala Property",
+    title: { absolute: "Houses & Apartments for Sale in Dehiwala" },
     description:
       "Explore Dehiwala between Colombo 06 and Mount Lavinia. Check current availability if you’re looking for a house or apartment in the suburb.",
   },
   "mount-lavinia": {
-    title: "Mount Lavinia Property",
+    title: { absolute: "Houses & Apartments for Sale in Mount Lavinia" },
     description:
       "Explore Mount Lavinia’s coastal neighbourhood and residential streets. Check availability if you’re looking for a house or apartment near the coast.",
   },
   nugegoda: {
-    title: "Nugegoda Property",
+    title: { absolute: "Houses & Apartments for Sale in Nugegoda" },
     description:
       "Explore Nugegoda around its town centre and quieter residential streets. Check local property availability or discuss your search with Panthera Properties.",
   },
@@ -149,14 +149,12 @@ export default async function NeighborhoodPage({ params, searchParams }: Props) 
   return (
     <>
       <PageHero eyebrow={h.tagline ?? undefined} title={h.name} intro={h.description ?? undefined} image={h.imageUrl} imageNote="Illustrative imagery" compact />
-      {h.slug === "battaramulla" && (
-  <section className="container-x pt-12" aria-labelledby="battaramulla-guide">
-    <h2 id="battaramulla-guide" className="display text-3xl">
-      Buying a home in Battaramulla
-    </h2>
-    <p className="mt-4 max-w-2xl">{buyerNotes.battaramulla}</p>
-  </section>
-)}
+      {buyerNotes[h.slug] ? (
+        <section className="container-x pt-12" aria-labelledby="buyer-notes">
+          <h2 id="buyer-notes" className="display text-3xl">What to check when buying in {h.name}</h2>
+          <p className="mt-4 max-w-2xl leading-relaxed text-mist">{buyerNotes[h.slug]}</p>
+        </section>
+      ) : null}
       <section className="container-x py-16 pb-24">
         <div className="mb-10 flex flex-wrap items-center justify-between gap-4 border-b border-line pb-6">
           <p className="text-sm text-mist">{total} {total === 1 ? "property" : "properties"} in {h.name}</p>

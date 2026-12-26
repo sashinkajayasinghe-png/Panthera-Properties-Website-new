@@ -3,7 +3,7 @@ title: "Sri Lanka Residence Visas Through Property: Urban vs Suburban Thresholds
 slug: "sri-lanka-residence-visas-through-property-urban-vs-suburban"
 metaTitle: "Sri Lanka Residence Visas Through Property | 2027 Guide"
 metaDescription: "Compare urban and suburban property routes discussed in the guide, including investment thresholds, banking steps, and costs to check before buying."
-excerpt: "Understand the costs associated with buying a Colombo apartment, including stamp duty, VAT, legal fees and other financial considerations."
+excerpt: "Compare urban and suburban condominium visa thresholds, how funds move from an IIA to a VPFCA, annual fees and the key checks for overseas buyers."
 primaryKeyword: "sri lanka residence visa property investment"
 secondaryKeywords:
   - "Sri Lanka 10 year residence visa apartment"
@@ -76,7 +76,7 @@ Applications are submitted to the **Department of Immigration and Emigration —
 - **Annual visa fees:** Currently **USD 200 per year** for the main applicant, **USD 200 per year** for a spouse, and **USD 200 per year** for each dependant ([Department of Immigration and Emigration](https://www.immigration.gov.lk/pages_t.php?id=67)).
 - **Periodic review & notice rules:** Under the Investor Visa terms, the qualifying investment is reviewed every **two years** by the Department's Investigation Division. Holders must notify the Department in writing within **two months** of any material changes, provide **two months' written notice** before terminating the qualifying investment, and give **14 working days' notice** if departing Sri Lanka permanently ([Department of Immigration and Emigration](https://www.immigration.gov.lk/pages_t.php?id=67)).
 
-> **Aligning a Colombo apartment with a 5- or 10-year residence visa?** [Message Panthera Properties on WhatsApp (+94 77 887 9643)](https://www.pantheraproperties.vip/) to request a **Visa-Aligned Colombo & Suburbs Shortlist** and coordinate your bank, notary, and viewing schedule in one brief.
+> **Aligning a Colombo apartment with a 5- or 10-year residence visa?** [Message Panthera Properties on WhatsApp (+94 77 887 9643)](https://wa.me/94778879643) to request a **Visa-Aligned Colombo & Suburbs Shortlist** and coordinate your bank, notary, and viewing schedule in one brief.
 
 ## Three Strategic Rules Before Buying for Residency
 
@@ -100,7 +100,7 @@ Maintaining your residence visa depends on maintaining the qualifying investment
 Whether you are targeting a 10-year urban base in Colombo 03, 05, or 07 or a value-driven inner-suburban apartment in Rajagiriya or Nawala, [Panthera Properties](https://www.pantheraproperties.vip/) works discreetly alongside your Sri Lankan bank and conveyancing counsel so your property selection and residency paperwork move in lockstep.
 
 - **Book a private visa-aligned brief on WhatsApp:** `+94 77 887 9643`
-- **Explore Luxury Apartments & Colombo Neighbourhoods:** [pantheraproperties.vip](https://www.pantheraproperties.vip/)
-- **Request a private consultation:** Visit [pantheraproperties.vip](https://www.pantheraproperties.vip/) and share your preferred budget band (LKR 50M to LKR 1B+) and residency goals.
+- **Explore Luxury Apartments & Colombo Neighbourhoods:** [luxury apartments](https://www.pantheraproperties.vip/collections/luxury-apartments) and [neighbourhood guides](https://www.pantheraproperties.vip/neighborhoods)
+- **Request a private consultation:** Visit our [private consultation page](https://www.pantheraproperties.vip/contact) and share your preferred budget band (LKR 50M to LKR 1B+) and residency goals.
 
 *Editorial note: This guide is provided for general informational purposes based on Department of Immigration and Emigration guidelines and publicly available Sri Lankan property regulations as of late 2026. Visa categories, minimum USD investment thresholds, and VPFCA banking rules are subject to government revision; always confirm current eligibility and documentation directly with the Department of Immigration and Emigration (`www.immigration.gov.lk`), your licensed Sri Lankan bank, and a qualified Sri Lankan immigration or property lawyer prior to committing funds.*

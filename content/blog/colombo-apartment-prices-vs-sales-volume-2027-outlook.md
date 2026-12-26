@@ -75,7 +75,7 @@ Many affluent Colombo owners—particularly those holding luxury apartments abov
 ### 4. Use Foreign-Currency Purchasing Power Strategically
 With the Sri Lankan rupee trading near **LKR 333 per US dollar** in late 2026 and Colombo District accounting for **78% of all condominium transactions** ([Global Property Guide](https://www.globalpropertyguide.com/asia/sri-lanka/price-history); [CBSL Q2 2026](https://www.cbsl.gov.lk/sites/default/files/cbslweb_documents/statistics/real_estate_market_analysis_2026_q2.pdf)), buyers earning in USD, GBP, EUR, or AUD can acquire prime Colombo residences and inner-suburban assets at globally competitive entry tickets while focusing strictly on the most liquid neighbourhoods.
 
-> **Looking for quiet off-market opportunities in Colombo?** [Message Panthera Properties on WhatsApp (+94 77 887 9643)](https://www.pantheraproperties.vip/) with your target budget band (LKR 50M to LKR 1B+) and ownership profile to receive our current **Colombo & Suburbs Off-Market Shortlist**.
+> **Looking for quiet off-market opportunities in Colombo?** [Message Panthera Properties on WhatsApp (+94 77 887 9643)](https://wa.me/94778879643) with your target budget band (LKR 50M to LKR 1B+) and ownership profile to receive our current **Colombo & Suburbs Off-Market Shortlist**.
 
 ## Frequently Asked Questions
 
@@ -93,7 +93,7 @@ Have your **Inward Investment Account (IIA)** open with a licensed Sri Lankan ba
 In a market where headline prices stay firm but transaction volumes reward decisive buyers, disciplined sourcing matters more than ever. At [Panthera Properties](https://www.pantheraproperties.vip/), we represent discerning overseas clients discreetly—matching verified cash-ready buyers with realistically priced luxury apartments, private villas, and commercial spaces across Colombo 1–15 and the suburbs.
 
 - **Request our Off-Market Shortlist on WhatsApp:** `+94 77 887 9643`
-- **Explore Collections & Neighbourhoods:** [pantheraproperties.vip](https://www.pantheraproperties.vip/)
-- **Book a private consultation:** Visit [pantheraproperties.vip](https://www.pantheraproperties.vip/) and share your preferred asset class, neighbourhood, and budget band (LKR 50M to LKR 1B+).
+- **Explore Collections & Neighbourhoods:** [all properties](https://www.pantheraproperties.vip/properties) and [neighbourhood guides](https://www.pantheraproperties.vip/neighborhoods)
+- **Book a private consultation:** Visit our [private consultation page](https://www.pantheraproperties.vip/contact) and share your preferred asset class, neighbourhood, and budget band (LKR 50M to LKR 1B+).
 
 *Editorial note: Market indices and macroeconomic figures cited in this article are drawn from Central Bank of Sri Lanka publications and third-party Sri Lankan market analyses released through late 2026. Past price trends and index movements do not guarantee future performance; always conduct independent valuation and legal due diligence prior to committing capital.*

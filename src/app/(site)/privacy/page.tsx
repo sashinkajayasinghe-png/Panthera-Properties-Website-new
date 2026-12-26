@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { BRAND } from "@/lib/constants";
 import { getHomepageContent } from "@/lib/content";
+import { CookieSettingsButton } from "@/components/layout/CookieConsent";
 import { PageHero } from "@/components/layout/PageHero";
 
 export const metadata: Metadata = {
@@ -55,10 +56,16 @@ export default async function PrivacyPage() {
           <div id="cookies" className="scroll-mt-28">
             <h2>Cookies and browser storage</h2>
             <p>
-              This website does not use advertising or analytics cookies. We use essential browser storage only: to remember whether you have
-              seen the introduction and cookie notice, and — for administrators only — a secure, HTTP-only session cookie
-              to keep you signed in. Embedded videos or virtual tours, where present, are served by their providers.
+              With your permission, we use Google Analytics cookies to understand how visitors use this website, including which pages are
+              viewed and when someone selects a WhatsApp, phone or email link. Google processes this information for us. Analytics does not
+              load unless you accept it, and you can change your choice at any time. We do not use advertising cookies.
             </p>
+            <p className="mt-4">
+              We also use essential browser storage: to remember your cookie choice and whether you have seen the introduction, and — for
+              administrators only — a secure, HTTP-only session cookie to keep you signed in. Embedded videos or virtual tours, where
+              present, are served by their providers.
+            </p>
+            <CookieSettingsButton />
           </div>
           <div>
             <h2>Listings and photography</h2>

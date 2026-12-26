@@ -83,7 +83,7 @@ Whether you are purchasing a freehold condominium in Colombo 03, 05, or 07 (see 
 4. **Collect and archive your investment paper trail:** Ask your bank for formal inward-remittance / investment confirmations and store them alongside your registered title deed or lease agreement.
 5. **Credit rent and future resale proceeds back to the same IIA:** Net rental income and eventual resale proceeds (including capital gains, after applicable taxes such as Sri Lanka's 15% individual capital gains tax effective June 2026) can be credited back to the **same IIA** and remitted abroad in foreign currency under Central Bank rules ([Commercial Bank](https://www.combank.lk/non-resident/investments/inward-investment-accounts-iias); [Nitarya Global](https://nitaryaglobal.com/sri-lanka)).
 
-> **Planning a Colombo purchase from abroad?** Before wiring a single deposit, [message Panthera Properties on WhatsApp (+94 77 887 9643)](https://www.pantheraproperties.vip/) to request our **Overseas Buyer Banking & Due-Diligence Checklist**—and align your IIA setup with your shortlist.
+> **Planning a Colombo purchase from abroad?** Before wiring a single deposit, [message Panthera Properties on WhatsApp (+94 77 887 9643)](https://wa.me/94778879643) to request our **Overseas Buyer Banking & Due-Diligence Checklist**—and align your IIA setup with your shortlist.
 
 ## What Documents Do Sri Lankan Banks Require to Open an IIA?
 
@@ -123,7 +123,7 @@ Under Central Bank directions, sale proceeds from a permitted investment origina
 A well-structured Colombo property acquisition starts long before the keys change hands. At [Panthera Properties](https://www.pantheraproperties.vip/), we guide overseas buyers discreetly through neighbourhood selection, comparable pricing, and coordination with your bank and conveyancing notary so both entry and exit remain straightforward.
 
 - **Request our Overseas Buyer Banking & Due-Diligence Checklist on WhatsApp:** `+94 77 887 9643`
-- **Explore Colombo 1–15 & Suburban Neighbourhoods:** [pantheraproperties.vip](https://www.pantheraproperties.vip/)
-- **Book a private consultation:** Visit [pantheraproperties.vip](https://www.pantheraproperties.vip/) and share your preferred property type and budget band (LKR 50M to LKR 1B+) for a curated shortlist.
+- **Explore Colombo 1–15 & Suburban Neighbourhoods:** [neighbourhood guides](https://www.pantheraproperties.vip/neighborhoods)
+- **Book a private consultation:** Visit our [private consultation page](https://www.pantheraproperties.vip/contact) and share your preferred property type and budget band (LKR 50M to LKR 1B+) for a curated shortlist.
 
 *Editorial note: This guide is provided for general informational purposes based on Central Bank of Sri Lanka directions and licensed commercial bank guidelines publicly available as of late 2026. Foreign exchange regulations, bank KYC requirements, and tax rules are subject to change; always confirm exact account structuring and remittance procedures directly with an Authorised Dealer (licensed Sri Lankan bank) and a qualified Sri Lankan attorney-at-law prior to transferring funds.*

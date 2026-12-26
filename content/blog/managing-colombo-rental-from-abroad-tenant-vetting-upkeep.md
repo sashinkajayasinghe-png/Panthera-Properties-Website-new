@@ -49,7 +49,7 @@ Crucially, however, **that statutory fast-track protection applies only when you
 
 ## 2. Corporate & Expatriate Tenant Screening Protocol
 
-Preventing tenant default starts before you hand over a single key. In [Colombo 02–07](/blog/colombo-02-vs-colombo-04-vertical-living-compared), [Rajagiriya](/blog/rajagiriya-investment-guide-rental-yields-colombo), and diplomatic pockets of [Battaramulla and Pelawatte](/blog/battaramulla-pelawatte-suburban-property-investment-guide), target **multinational corporate leases, diplomatic missions, NGOs, and vetted senior professionals**—and run every applicant through a five-point screening checklist ([Ventura Living](https://venturalivingsl.com/property-management.html); [LPMS](https://www.lankapropertymanagementservices.com/)):
+Preventing tenant default starts before you hand over a single key. In [Colombo 02–07](https://www.pantheraproperties.vip/neighborhoods), [Rajagiriya](/blog/rajagiriya-investment-guide-rental-yields-colombo), and diplomatic pockets of [Battaramulla and Pelawatte](/blog/battaramulla-pelawatte-suburban-property-investment-guide), target **multinational corporate leases, diplomatic missions, NGOs, and vetted senior professionals**—and run every applicant through a five-point screening checklist ([Ventura Living](https://venturalivingsl.com/property-management.html); [LPMS](https://www.lankapropertymanagementservices.com/)):
 
 | Screening Check | What to Request | Why It Protects Overseas Owners |
 | :--- | :--- | :--- |
@@ -65,7 +65,7 @@ If you live in London, Sydney, or Dubai, hiring a dedicated Colombo property man
 
 - **Tenant sourcing & placement:** Typically **half to one month's rent** for marketing, viewings, vetting, inventory handover, and lease coordination.
 - **Ongoing long-term management:** Commonly **8% to 10% of monthly rent** (for example, 8.5% monthly rent for full overseas apartment management) or flat monthly retainers starting around **USD 250/month** for standalone houses and villas requiring regular gardener, pool, and preventative upkeep ([Ventura Living](https://venturalivingsl.com/property-management.html); [Maison Ceylon](https://www.maisonceylon.com/property-management)).
-- **Short-stay / Airbnb co-hosting:** Higher operational intensity typically commands **12% to 20% of gross bookings** (see our [Corporate Leases vs Short-Stay Airbnb Net Yield Reality Check](/blog/long-let-corporate-leases-vs-short-stay-airbnb-colombo)).
+- **Short-stay / Airbnb co-hosting:** Higher operational intensity typically commands **12% to 20% of gross bookings**.
 
 ### Four Non-Negotiable Rules Before Handing Over Your Keys
 1. **Set a written spending cap:** Require your manager to obtain your written approval on competitive quotes for any single repair exceeding an agreed threshold (for example, **USD 250–300** or LKR 75,000–100,000) ([Maison Ceylon](https://www.maisonceylon.com/property-management)).
@@ -73,7 +73,7 @@ If you live in London, Sydney, or Dubai, hiring a dedicated Colombo property man
 3. **Run pre-monsoon preventative maintenance:** For standalone villas in [Nawala](/blog/inside-nawala-residential-lanes-vs-city-towers-colombo) or [Battaramulla](/neighborhoods/battaramulla), schedule twice-yearly gutter clearing, roof/waterproofing inspections, air-con servicing, and pest control before the May and October monsoon peaks.
 4. **Demand clean monthly statements:** Receive one itemised monthly PDF showing rent collected, municipal rates or maintenance paid, and net proceeds—making Sri Lankan rental income tax filing effortless.
 
-> **Buying a Colombo property to hold and lease from abroad?** Start with an asset designed for low-maintenance ownership—[complete our Private Consultation form on pantheraproperties.vip](https://www.pantheraproperties.vip/) or message us on WhatsApp (`+94 77 887 9643`) to shortlist lock-and-leave luxury apartments and turnkey corporate-grade residences.
+> **Buying a Colombo property to hold and lease from abroad?** Start with an asset designed for low-maintenance ownership—[complete our private consultation form](https://www.pantheraproperties.vip/contact) or message us on WhatsApp (`+94 77 887 9643`) to shortlist lock-and-leave luxury apartments and turnkey corporate-grade residences.
 
 ## 4. Collecting Rent & Repatriating Income Cleanly
 
@@ -92,14 +92,14 @@ Yes. In a professionally run condominium tower, the **Management Corporation** h
 Never leave a tropical home shut up without airflow for months. Arrange a **vacant-property care visit every two to four weeks** to air out rooms, run air-conditioning units briefly to prevent mould, flush plumbing traps, and inspect for leaks ([Ventura Living](https://venturalivingsl.com/property-management.html)).
 
 ### Do I need to fly to Colombo to sign a new lease when my tenant changes?
-No. A registered **Special Power of Attorney** (executed abroad and registered at the Registrar General's Department within three months—see our [Remote Buying \& Power of Attorney Guide](/blog/buy-colombo-property-without-flying-in-power-of-attorney)) allows your appointed representative in Colombo to execute notarially attested lease deeds on your behalf.
+No. A registered **Special Power of Attorney** (executed abroad and registered at the Registrar General's Department within three months) allows your appointed representative in Colombo to execute notarially attested lease deeds on your behalf.
 
 ## Start With a Management-Ready Colombo Shortlist
 
 Smooth remote ownership begins with choosing the right building, the right Management Corporation, and the right tenant catchment. At [Panthera Properties](https://www.pantheraproperties.vip/), we advise overseas investors across London, Sydney, Dubai, and beyond on acquiring high-demand Colombo apartments and villas built for effortless long-term holding.
 
-- **Request a Private Consultation:** Visit [pantheraproperties.vip](https://www.pantheraproperties.vip/) and share your preferred budget band (LKR 50M to LKR 1B+) and rental objectives.
+- **Request a Private Consultation:** Visit our [private consultation page](https://www.pantheraproperties.vip/contact) and share your preferred budget band (LKR 50M to LKR 1B+) and rental objectives.
 - **Direct WhatsApp consultation:** `+94 77 887 9643`
-- **Explore Collections & Neighbourhoods:** [pantheraproperties.vip](https://www.pantheraproperties.vip/)
+- **Explore Collections & Neighbourhoods:** [all properties](https://www.pantheraproperties.vip/properties) and [neighbourhood guides](https://www.pantheraproperties.vip/neighborhoods)
 
 *Editorial note: Sri Lankan lease recovery provisions, stamp duty rates, and property management fee ranges reflect publicly available statutes and service benchmarks as of late 2026. Tenancy laws and tax obligations can change; always have a qualified Sri Lankan attorney-at-law draft and attest your lease deed and consult a Sri Lankan chartered accountant on rental tax compliance.*

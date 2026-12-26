@@ -63,7 +63,7 @@ If your goal is a private courtyard villa in Cinnamon Gardens (Colombo 07), a re
   1. **A long-term lease of up to 99 years**, registered on title.
   2. **A locally incorporated company with less than 50% foreign shareholding**, where the company secretary must provide documentary proof of local majority ownership to the Registrar of Lands upon registration ([Land Act No. 38 of 2014](https://www.ird.gov.lk/en/publications/Acts_Land%20Tax/Land_Act_No._38%28E%29.pdf)).
 
-> **Investing from abroad?** If you are weighing a luxury apartment in Colombo 02–07 against a suburban villa or land plot in Nawala, Rajagiriya, or Battaramulla, [message Panthera Properties on WhatsApp (+94 77 887 9643)](https://www.pantheraproperties.vip/) to request a discreet shortlist matched to your citizenship status and budget.
+> **Investing from abroad?** If you are weighing a luxury apartment in Colombo 02–07 against a suburban villa or land plot in Nawala, Rajagiriya, or Battaramulla, [message Panthera Properties on WhatsApp (+94 77 887 9643)](https://wa.me/94778879643) to request a discreet shortlist matched to your citizenship status and budget.
 
 ## 3. Why the Inward Investment Account (IIA) Protects Your Exit
 
@@ -105,8 +105,8 @@ To compare these areas at the same budget, see [what LKR 100 million to 250 mill
 
 Whether you are a foreign national evaluating a luxury apartment in Colombo 02–07, a dual citizen searching for a private villa in Nawala or Battaramulla, or an investor exploring commercial addresses across the city, Panthera Properties works discreetly from first brief to legal handover.
 
-- **Explore our collections & neighbourhoods:** [pantheraproperties.vip](https://www.pantheraproperties.vip/)
+- **Explore our collections & neighbourhoods:** [all properties](https://www.pantheraproperties.vip/properties) and [neighbourhood guides](https://www.pantheraproperties.vip/neighborhoods)
 - **Direct WhatsApp consultation:** `+94 77 887 9643`
-- **Request a private consultation:** Visit [pantheraproperties.vip](https://www.pantheraproperties.vip/) and share your target neighbourhood, property type, and budget band (LKR 50M to LKR 1B+) for a curated shortlist.
+- **Request a private consultation:** Visit our [private consultation page](https://www.pantheraproperties.vip/contact) and share your target neighbourhood, property type, and budget band (LKR 50M to LKR 1B+) for a curated shortlist.
 
 *Editorial note: This guide is provided for general informational purposes based on publicly available Sri Lankan property and tax statutes as of late 2026. Foreign ownership rules, visa criteria, and tax rates are subject to statutory amendment; always confirm transaction structuring and tax liabilities with a qualified Sri Lankan attorney-at-law or conveyancing notary prior to executing a purchase agreement.*
